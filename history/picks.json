@@ -3618,5 +3618,58 @@
     }
    }
   ]
+ },
+ {
+  "date": "2026-12-04",
+  "id": "starknet",
+  "sym": "STRK",
+  "name": "Starknet",
+  "rank": 115,
+  "price": 0.04125799,
+  "mcap": 326307046.0,
+  "ch7": 34.961,
+  "ch30": -5.2733,
+  "cats": [
+   "Infrastructure",
+   "Smart Contract Platform",
+   "Solana Ecosystem",
+   "Ethereum Ecosystem",
+   "Layer 2 (L2)"
+  ],
+  "headline": "EY 기술 도입, 기관 결제·대출 확장 중",
+  "intro": "이더리움 확장성을 위한 L2 검증 롤업 프로젝트임. STARK 암호증명 기반으로 탈중앙화·보안성 유지하며 거래 처리함. 최근 글로벌 회계법인 EY의 기술 통합 소식으로 주목받음.",
+  "institutions": "EY의 Nightfall 솔루션을 Starknet에 통합해 기관용 프라이빗 결제 지원 발표됨. WBTC 생태계 확장과 연계해 STRK 보상 및 기관 대출 서비스 도입 확인됨.",
+  "risks": "기관 파트너십이 초기 단계로 실사용 규모·채택률 검증 필요함. 최근 30일 가격은 하락세로 모멘텀 지속성 불확실함.",
+  "evidence": [
+   {
+    "title": "스타크넷, EY의 Nightfall 통합으로 기관 비공개 결제 활성화",
+    "src": "CoinMarketCap",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaVpjNUVCT0tnbGJ0d0V1ZEFxNk8zQVpEX01hQXROQXVWcFBLZGYxWHhtdEtUTFV6WVhQMTROX1U5bWFmV0piNXlEU00xZkk1UDhybGlUbWpDMXhiazZDV0IyMFJaUmdKMm8wa1ptLWNVanJIZ3F3NFctd09DX2MxamNNSVlqTHZqb1lfZXBFa2VSd0FsT1BIOHhoTmxBTlE5c1R4TVl6Z1lDTWpRZ1Vja2JzUEdSQms?oc=5",
+    "ts": "2026-11-22 00:15",
+    "lang": "en",
+    "orig": "Starknet Integrates EY's Nightfall To Enable Private Institutional Payments",
+    "real": "https://coinmarketcap.com/academy/article/starknet-integrates-eys-nightfall-to-enable-private-institutional-payments",
+    "ko": {
+     "sum": "StarkWare가 Ernst & Young(EY)이 개발한 영지식 프라이버시 레이어 Nightfall을 Starknet 레이어2 네트워크에 통합함. 은행 및 기업 대상 기밀 국경간 B2B 결제, 기밀 자금관리, 24시간 토큰화 자산 이전을 이더리움 연계 환경에서 지원하며 선택적 공개·감사·KYC 준수 기능도 포함함. EY 글로벌 블록체인 리더 Paul Brody는 프라이버시가 대규모 기업 온체인 결제의 '빠진 요소'라고 평가함. StarkWare 사업개발 총괄 Alex Gruell은 Nightfall이 KYC 인증이 필요한 기관에 특히 유용하다고 설명하며 Canton Network 등 폐쇄형 모델과 차별화함. Starknet의 TVL은 약 $280 million이며, 2025년 스테이블코인·토큰화 결제 조정 정산액은 $10 trillion을 넘어섬.",
+     "quotes": [
+      "\"대규모 기업 온체인 결제에 빠져 있던 요소\" — Paul Brody",
+      "\"블록체인 온보딩 과정에서 즉시 사용 가능한 KYC 검증이 필요한 기관에 특히 유용하다\" — Alex Gruell"
+     ]
+    }
+   },
+   {
+    "title": "WBTC 비공개 디파이로 확대, STRK 보상 및 기관 대출",
+    "src": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSnplYUZwd0t6dkZHM1pjcWRwSzZyZkc5VnBBR043Xy1HU2oxb0ZfYlYyR3cxODM4LVljUnB4d3hCUVFfMFJpZ1hNUENHNzdkZXVGRGx5bjJlUXhSckIxWU4xdTJiRHhxYl9zTVR6WVUwa3JnU0RBMnhUS0JRcGNuTVlWeGFMY0lpTTF3NmF1dFBmUXQ0ZjIzQUlBWHFYUjJLRE83Y2g0dDRVMzB1OU4xSjhiQTdpN0tzVk1aWGxHbUlzcE95STZ6LUtOR2s?oc=5",
+    "ts": "2026-11-16 17:00",
+    "lang": "en",
+    "orig": "WBTC Expands Into Confidential DeFi, STRK Rewards and Institutional Lending",
+    "real": "https://www.tradingview.com/news/newsbtc:15587f88e094b:0-wbtc-expands-into-confidential-defi-strk-rewards-and-institutional-lending/",
+    "ko": {
+     "sum": "WBTC가 Zama, Twinstake, Two Prime와의 통합을 통해 기밀 DeFi, STRK 보상, 기관 대출 영역으로 확장함. Zama의 완전동형암호(FHE) 기술을 적용한 Wintermute Confidential WBTC 볼트(Armitage 큐레이션, Morpho 기반)는 개별 입출금액과 지분 잔액을 암호화하되 지갑주소·거래시각·집계 지표는 공개 유지함. Twinstake와 연계된 Endur 운영 ERC-4626 볼트를 통해 WBTC 보유자가 Starknet 네이티브 스테이킹에 참여, STRK로 보상을 받아 WBTC로 자동 전환됨. Two Prime Axiom WBTC Yield Vault(Pareto 통해 제공)는 심사된 기관 차입자 대상 기관 대출 전략을 제공하며 ICE Digital Trust가 주요 수탁, Copper가 스마트컨트랙트 서명 인프라를 담당함.",
+     "quotes": []
+    }
+   }
+  ]
  }
 ]
