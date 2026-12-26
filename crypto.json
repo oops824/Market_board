@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-26 06:15 KST",
+ "updated": "2026-12-26 14:39 KST",
  "fng": {
   "value": 15,
   "label": "Extreme Fear",
-  "week": 10
+  "week": 12
  },
- "overall": "비트코인·이더리움 중심 현물 ETF 순유입 지속. 선물 펀딩비 양수 우위로 롱 포지션 과열 신호. 옵션 맥스페인과 현재가 괴리 확대 추세(BTC 48k→현재 49.4k, ETH 1.54k→현재 1.57k)로 변동성 확대 예상. 솔라나·하이퍼리퀴드·수이 강한 롱 쏠림(LS비 2.4~2.9) 대비 선물·옵션 헤징 미약.",
+ "overall": "FOMC 금리 인하(17일 전) 이후 비트코인 현물 ETF 순유입 지속으로 연말 반등 기대 형성. 대형 코인(BTC, ETH)은 상대적 안정, 중·소형 코인(SOL, ONDO, SUI)은 강한 하락세 지속 중. 선물 시장 전반적 롱 쏠림(2.1~3.0배) 대비 고펀딩에서 저펀딩·음수펀딩으로 급전환, 과열 단계 쇠퇴·조정 심화 신호. 옵션 맥스페인 현재가 괴리 확대(ETH +9%, 대다수 -2~-10%), 불확실성 고조.",
  "pick": {
   "date": "2026-12-21",
   "id": "pi-network",
@@ -50,8 +50,8 @@
     }
    }
   ],
-  "now": 0.055895,
-  "ch24": 1.3093789913102811
+  "now": 0.05545,
+  "ch24": -4.896125845405075
  },
  "pastPicks": [
   {
@@ -60,8 +60,8 @@
    "name": "Algorand",
    "headline": "그레이스케일, 알고랜드 '양자 저항성' 선두권 평가",
    "pickPrice": 0.104638,
-   "price": 0.10807,
-   "since": 3.279879202584146
+   "price": 0.106363,
+   "since": 1.648540683117039
   },
   {
    "date": "2026-12-17",
@@ -69,8 +69,8 @@
    "name": "FIGHT",
    "headline": "UFC 공식 파트너십 스포츠 팬덤 토큰",
    "pickPrice": 0.04216615,
-   "price": 0.0228718,
-   "since": -45.75791244872961
+   "price": 0.02290429,
+   "since": -45.68086012121096
   },
   {
    "date": "2026-12-05",
@@ -78,8 +78,8 @@
    "name": "Filecoin",
    "headline": "그레이스케일 신탁 상장, SEC는 증권성 지목",
    "pickPrice": 0.441299,
-   "price": 0.441212,
-   "since": -0.019714524619363072
+   "price": 0.437236,
+   "since": -0.9206909600973479
   },
   {
    "date": "2026-12-04",
@@ -87,8 +87,8 @@
    "name": "Starknet",
    "headline": "EY 기술 도입, 기관 결제·대출 확장 중",
    "pickPrice": 0.04125799,
-   "price": 0.062542,
-   "since": 51.58760763672685
+   "price": 0.06261,
+   "since": 51.75242419710702
   },
   {
    "date": "2026-12-02",
@@ -96,8 +96,8 @@
    "name": "SOON",
    "headline": "SOON, 기관 관여 근거 확인 불가",
    "pickPrice": 0.268505,
-   "price": 0.186362,
-   "since": -30.59272639243217
+   "price": 0.185065,
+   "since": -31.075771400905005
   },
   {
    "date": "2026-11-30",
@@ -105,8 +105,8 @@
    "name": "Vision",
    "headline": "",
    "pickPrice": 0.03348826,
-   "price": 0.03809658,
-   "since": 13.761001616685963
+   "price": 0.03814483,
+   "since": 13.905081960066013
   },
   {
    "date": "2026-11-29",
@@ -114,8 +114,8 @@
    "name": "Litecoin",
    "headline": "",
    "pickPrice": 43.94,
-   "price": 41.43,
-   "since": -5.712335002275825
+   "price": 41.61,
+   "since": -5.302685480200264
   },
   {
    "date": "2026-11-28",
@@ -123,8 +123,8 @@
    "name": "Monero",
    "headline": "",
    "pickPrice": 407.51,
-   "price": 406.1,
-   "since": -0.3460037790483539
+   "price": 407.68,
+   "since": 0.041716767686694745
   },
   {
    "date": "2026-11-27",
@@ -132,8 +132,8 @@
    "name": "Dogecoin",
    "headline": "",
    "pickPrice": 0.056465,
-   "price": 0.04974429,
-   "since": -11.902435136810418
+   "price": 0.04920244,
+   "since": -12.862056140972289
   },
   {
    "date": "2026-11-24",
@@ -141,8 +141,8 @@
    "name": "Shiba Inu",
    "headline": "T.로우프라이스 ETF, SHIB 편입 거론",
    "pickPrice": 3.64e-06,
-   "price": 3.19e-06,
-   "since": -12.362637362637363
+   "price": 3.17e-06,
+   "since": -12.91208791208791
   },
   {
    "date": "2026-11-22",
@@ -150,8 +150,8 @@
    "name": "Genius",
    "headline": "동명 주식 애널리스트 평가뿐, 토큰 자체 근거 희박",
    "pickPrice": 0.298687,
-   "price": 0.213421,
-   "since": -28.546940442670753
+   "price": 0.214082,
+   "since": -28.325638544697284
   },
   {
    "date": "2026-11-21",
@@ -159,8 +159,8 @@
    "name": "Jito",
    "headline": "한화가 선택한 솔라나 스테이킹, 기관 상품화 본격화",
    "pickPrice": 0.227181,
-   "price": 0.170573,
-   "since": -24.917576733969828
+   "price": 0.172678,
+   "since": -23.99100276871745
   },
   {
    "date": "2026-11-20",
@@ -168,8 +168,8 @@
    "name": "Sky",
    "headline": "동명 기관뉴스뿐, 실질 연관성 불분명",
    "pickPrice": 0.04722245,
-   "price": 0.04344394,
-   "since": -8.001511992706856
+   "price": 0.04325365,
+   "since": -8.40447710781631
   },
   {
    "date": "2026-11-19",
@@ -177,8 +177,8 @@
    "name": "Aero",
    "headline": "DEX 토큰 Aero, 기관 관여 근거는 불명확",
    "pickPrice": 0.425402,
-   "price": 0.411824,
-   "since": -3.191804457900993
+   "price": 0.412898,
+   "since": -2.939337379702023
   }
  ],
  "etf": {
@@ -274,7 +274,7 @@
    "sum5": 20.2,
    "sum7": -350.8,
    "streak": 2,
-   "fetched": "2026-12-26 06:15",
+   "fetched": "2026-12-26 14:39",
    "stale": false,
    "src": "Farside Investors"
   },
@@ -347,7 +347,7 @@
    "sum5": 59.8,
    "sum7": 97.0,
    "streak": 1,
-   "fetched": "2026-12-26 06:15",
+   "fetched": "2026-12-26 14:39",
    "stale": false,
    "src": "Farside Investors"
   },
@@ -404,7 +404,7 @@
    "sum5": -2.3,
    "sum7": -2.3,
    "streak": 1,
-   "fetched": "2026-12-26 06:15",
+   "fetched": "2026-12-26 14:39",
    "stale": false,
    "src": "Farside Investors"
   },
@@ -470,14 +470,13 @@
    "sum5": 10.7,
    "sum7": 15.3,
    "streak": 0,
-   "fetched": "2026-12-26 06:15",
+   "fetched": "2026-12-26 14:39",
    "stale": false,
    "src": "Farside Investors"
   }
  },
  "dom": {
   "t": [
-   "2026-09-26",
    "2026-09-27",
    "2026-09-28",
    "2026-09-29",
@@ -566,191 +565,192 @@
    "2026-12-21",
    "2026-12-22",
    "2026-12-23",
-   "2026-12-24"
+   "2026-12-24",
+   "2026-12-25"
   ],
   "dom": [
-   58.651,
-   58.611,
-   58.644,
-   58.614,
-   58.668,
-   58.953,
-   59.177,
-   58.895,
-   59.108,
-   58.95,
-   59.017,
-   59.125,
-   59.424,
-   59.54,
-   59.452,
-   59.438,
-   59.599,
-   59.807,
-   59.894,
-   59.786,
-   59.978,
-   59.987,
-   60.323,
-   60.209,
-   60.04,
-   60.232,
-   60.072,
-   59.995,
-   60.134,
-   60.093,
-   60.117,
-   60.029,
-   60.038,
-   60.152,
-   59.649,
-   59.841,
-   59.98,
-   59.932,
-   59.953,
-   60.12,
-   59.913,
-   59.864,
-   60.004,
-   60.079,
-   60.274,
-   60.472,
-   60.593,
-   60.149,
-   59.569,
-   59.845,
-   59.428,
-   59.482,
-   59.137,
-   58.795,
-   58.588,
-   58.615,
-   58.798,
+   58.626,
+   58.555,
+   58.697,
+   58.59,
+   58.618,
+   59.094,
+   59.038,
+   58.889,
+   59.038,
+   58.995,
+   59.081,
+   59.084,
+   59.426,
+   59.405,
+   59.543,
+   59.347,
+   59.752,
+   59.86,
+   60.08,
+   59.825,
+   59.873,
+   60.113,
+   60.219,
+   60.137,
+   60.059,
+   60.14,
+   60.022,
+   60.052,
+   60.052,
+   60.073,
+   60.051,
+   60.005,
+   60.046,
+   60.061,
+   59.766,
+   59.868,
+   59.988,
+   59.911,
+   59.971,
+   60.172,
+   59.855,
+   59.93,
+   60.007,
+   60.139,
+   60.279,
+   60.422,
+   60.576,
+   59.759,
+   59.432,
+   59.472,
+   59.402,
+   59.275,
+   59.196,
+   58.863,
    58.791,
-   58.797,
-   58.668,
-   58.599,
-   58.72,
-   58.477,
-   58.547,
-   58.689,
-   58.322,
-   58.548,
-   58.417,
-   56.308,
-   55.248,
-   54.195,
-   54.853,
-   55.401,
-   55.43,
-   56.328,
-   55.292,
-   55.18,
-   55.574,
-   55.463,
-   55.16,
-   54.68,
-   54.347,
-   54.364,
-   54.2,
-   54.57,
-   54.404,
-   54.133,
-   54.797,
-   54.816,
-   55.27
+   58.078,
+   58.47,
+   58.931,
+   58.576,
+   58.481,
+   58.726,
+   58.748,
+   58.568,
+   58.589,
+   58.653,
+   58.537,
+   58.541,
+   58.182,
+   56.143,
+   54.538,
+   54.091,
+   55.177,
+   55.247,
+   55.59,
+   55.653,
+   55.114,
+   55.411,
+   55.642,
+   55.21,
+   54.496,
+   54.514,
+   54.542,
+   54.23,
+   54.477,
+   54.299,
+   54.139,
+   54.25,
+   54.942,
+   54.852,
+   55.561
   ],
   "total2": [
-   1191.6,
-   1201.1,
-   1182.6,
-   1183.8,
-   1185.4,
-   1183.2,
-   1171.2,
-   1187.9,
-   1195.6,
-   1200.6,
-   1193.3,
-   1157.7,
-   1121.3,
-   1126.6,
-   1137.4,
-   1142.0,
-   1128.8,
-   1125.2,
-   1099.5,
-   1110.3,
-   1094.7,
-   1093.0,
-   1070.0,
-   1088.9,
-   1108.4,
-   1123.1,
-   1087.9,
-   1090.3,
-   1069.9,
-   1073.3,
-   1065.1,
-   1079.1,
-   1088.1,
-   1059.5,
-   1042.6,
-   1043.8,
-   1043.1,
-   1032.0,
-   1045.6,
-   1068.6,
-   1020.0,
-   1021.6,
-   1012.5,
-   1011.0,
-   991.4,
-   971.2,
-   975.5,
-   952.7,
-   933.9,
-   868.6,
-   891.6,
+   1198.9,
+   1176.7,
+   1174.0,
+   1184.5,
+   1195.0,
+   1194.8,
+   1179.8,
+   1190.8,
+   1195.0,
+   1196.3,
+   1171.4,
+   1154.3,
+   1131.6,
+   1135.9,
+   1133.2,
+   1154.2,
+   1130.7,
+   1124.7,
+   1081.7,
+   1107.8,
+   1097.7,
+   1088.7,
+   1097.1,
+   1089.3,
+   1106.2,
+   1102.5,
+   1093.4,
+   1078.5,
+   1077.2,
+   1070.4,
+   1066.2,
+   1082.7,
+   1073.1,
+   1050.4,
+   1043.7,
+   1047.2,
+   1049.5,
+   1029.5,
+   1040.8,
+   1071.3,
+   1019.1,
+   1021.1,
+   1015.1,
+   989.9,
+   990.7,
+   971.1,
+   962.7,
+   926.8,
+   918.3,
+   888.3,
+   888.9,
+   896.6,
+   896.7,
    889.8,
-   889.3,
-   881.3,
-   875.7,
-   826.7,
-   850.7,
-   857.8,
+   868.5,
+   812.6,
+   838.7,
+   862.4,
    862.8,
-   847.6,
-   855.1,
-   859.7,
-   854.4,
-   844.1,
-   847.7,
-   843.3,
-   857.7,
-   850.9,
-   826.4,
-   789.7,
-   737.8,
-   771.7,
-   769.6,
-   768.3,
-   783.8,
+   842.0,
+   861.1,
+   870.9,
+   849.4,
+   844.2,
+   851.7,
+   860.6,
+   854.2,
+   833.1,
+   811.4,
+   752.6,
+   749.1,
+   778.5,
+   769.2,
+   764.5,
+   778.8,
+   764.3,
    769.4,
-   763.5,
-   769.3,
-   774.6,
-   759.0,
-   754.1,
-   739.9,
-   775.8,
-   774.2,
-   790.4,
-   786.2,
-   765.3,
-   782.6,
-   778.2,
-   789.3
+   776.7,
+   772.5,
+   746.3,
+   754.7,
+   755.0,
+   760.7,
+   789.4,
+   784.0,
+   776.8,
+   761.6,
+   776.0,
+   784.5,
+   799.6
   ],
   "src": "CoinMarketCap"
  },
@@ -760,22 +760,18 @@
    "name": "비트코인",
    "cg": "bitcoin",
    "market": {
-    "price": 49458.0,
-    "mcap": 995310384285.0,
+    "price": 48977.0,
+    "mcap": 985627524900.0,
     "rank": 1,
-    "vol": 28274200416.0,
+    "vol": 27135421416.0,
     "high24": 50633.0,
-    "low24": 48538.0,
-    "ch24": 1.91545,
-    "ch7": 7.9228,
-    "ch30": -17.5127,
+    "low24": 48749.0,
+    "ch24": -1.43765,
+    "ch7": 4.4965,
+    "ch30": -19.2623,
     "ath": 126080.0,
-    "athPct": -60.77256,
+    "athPct": -61.15418,
     "spark": [
-     45997.522533,
-     45715.36258,
-     46989.775658,
-     46905.588651,
      47030.370092,
      47217.705291,
      47031.152014,
@@ -855,173 +851,183 @@
      49734.326296,
      49424.815776,
      49364.392427,
-     49435.607367
+     49435.607367,
+     49778.409815,
+     49860.883376,
+     49987.484142,
+     48981.540097
     ],
-    "sparkEnd": 1798233340773,
+    "sparkEnd": 1798263571981,
     "sparkStepH": 2,
-    "krw": 65922302.0
+    "krw": 65285762.0
    },
    "hl": {
-    "funding": 1.25e-05,
-    "fundingApr": 10.950000000000001,
-    "oiUsd": 2455548336.3852,
-    "mark": 49455.0,
-    "basis": -0.03294839634293556,
-    "vol24": 2722518751.6747694
+    "funding": 3.2736e-06,
+    "fundingApr": 2.8676736,
+    "oiUsd": 2375816148.03792,
+    "mark": 48979.0,
+    "basis": -0.05162812243008075,
+    "vol24": 3141314780.929285
    },
    "okx": {
-    "funding": 2.27818121925e-05,
+    "funding": -4.8550123225e-06,
     "nextFunding": null,
-    "oiUsd": 1722743884.3376396,
-    "oiCcy": 34838.026300000194,
-    "lsRatio": 1.45,
-    "oiChg24": 2.1241169204487154
+    "oiUsd": 1687425818.286639,
+    "oiCcy": 34451.39370000018,
+    "lsRatio": 1.5,
+    "oiChg24": -1.681607976160182
    },
    "options": {
     "nearest": {
      "exp": "2026-12-26",
-     "days": 0.4,
+     "days": 0.1,
      "maxPain": 48000.0,
-     "callOi": 1479.2,
-     "putOi": 923.0,
-     "pcr": 0.62
+     "callOi": 1665.4,
+     "putOi": 941.0,
+     "pcr": 0.57
     },
     "major": {
      "exp": "2027-01-29",
-     "days": 34.4,
+     "days": 34.1,
      "maxPain": 52000.0,
-     "callOi": 45421.0,
-     "putOi": 37910.0,
+     "callOi": 46165.1,
+     "putOi": 38091.5,
      "pcr": 0.83
     },
     "pcr": 0.78,
-    "underlying": 49564.02,
+    "underlying": 49086.72,
     "expiries": [
      {
       "exp": "2026-12-26",
-      "days": 0.4,
+      "days": 0.1,
       "maxPain": 48000.0,
-      "callOi": 1479.2,
-      "putOi": 923.0,
-      "pcr": 0.62
+      "callOi": 1665.4,
+      "putOi": 941.0,
+      "pcr": 0.57
      },
      {
       "exp": "2026-12-27",
-      "days": 1.4,
+      "days": 1.1,
       "maxPain": 48500.0,
-      "callOi": 976.3,
-      "putOi": 416.6,
-      "pcr": 0.43
+      "callOi": 1210.4,
+      "putOi": 631.3,
+      "pcr": 0.52
      },
      {
       "exp": "2026-12-28",
-      "days": 2.4,
-      "maxPain": 49000.0,
-      "callOi": 489.7,
-      "putOi": 648.4,
-      "pcr": 1.32
+      "days": 2.1,
+      "maxPain": 50000.0,
+      "callOi": 832.9,
+      "putOi": 899.1,
+      "pcr": 1.08
      },
      {
       "exp": "2026-12-29",
-      "days": 3.4,
-      "maxPain": 50000.0,
-      "callOi": 59.2,
-      "putOi": 17.3,
-      "pcr": 0.29
+      "days": 3.1,
+      "maxPain": 49500.0,
+      "callOi": 155.1,
+      "putOi": 58.1,
+      "pcr": 0.37
      },
      {
       "exp": "2027-01-01",
-      "days": 6.4,
+      "days": 6.1,
       "maxPain": 47000.0,
-      "callOi": 7523.5,
-      "putOi": 9392.4,
-      "pcr": 1.25
+      "callOi": 7423.8,
+      "putOi": 9627.4,
+      "pcr": 1.3
      },
      {
       "exp": "2027-01-08",
-      "days": 13.4,
+      "days": 13.1,
       "maxPain": 47000.0,
-      "callOi": 3968.6,
-      "putOi": 2470.2,
-      "pcr": 0.62
+      "callOi": 4019.6,
+      "putOi": 2521.8,
+      "pcr": 0.63
      }
     ]
    },
    "news": [
     {
-     "title": "비트코인 ETF 자금 이탈·예측시장 급성장…2026년 가상자산 시장 5대 변화",
+     "title": "비트코인 5만달러 회복…ETF 자금 유입에 연말 반등 기대 '솔솔'",
+     "src": "핀포인트뉴스",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DTXdMbThaOEh6OFlEQVhLYlRFSDJ4aVJ4R3ZJeGRZYnZJN1F3VGtrMEx1X0d5UHNCS0VqUFBVRVl5TmVuN2l3OXNBdlIxNFMxTkdlaUoxRjFZMlB1QVp0Q1FRZmlmUVJ1ZEJlekdTVDM5RkHSAXdBVV95cUxOeG5uTXBTWDlGOU5XSWZlRW5aV1FxMXB2YUVnWWhOclE4SDVBNTJlWHRCOGU0eUpFOVdrLV9QNGlYVFNSYTJraVBrdEUyNDc3UkIya0NWdFBacUVVa09ZMmJWNjRoa0ctSl9wOHJ4UTlRWXBTQTJ3QQ?oc=5",
+     "ts": "2026-12-26 14:32",
+     "lang": "ko"
+    },
+    {
+     "title": "[크립토 인앤아웃] 비트코인에 1억9937만 달러...지캐시·XRP도 1000만 달러대 유출",
+     "src": "토큰포스트",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE02Wm5wMzBwbGozcjNPT3BlV1FMdXhiS0JJRlIxbUNFbnVPenhNaGd4R1RPRXNDczVIVXlWNHpPbzA4Z0JScHduaTUtV2U1bzlWeUxmUk1DdDF0eUxNY0ltRdIBZkFVX3lxTE1SVF9LclQyVGdCbkIwTmpqM3VIa1pldUliWTMtR2xicEtZcEZMU3pUU0lVS2VTUjU4dEd6RmtKZHcxQVVNZkhFQzBnYWVLUEtkUzRuQ1R2ODEtalpuVFpRdENVVmdkZw?oc=5",
+     "ts": "2026-12-26 14:30",
+     "lang": "ko"
+    },
+    {
+     "title": "암호화폐 시장 극심한 공포에도 일부 알트코인 급등…비트코인 ETF 자금 유입 주목",
+     "src": "핀포인트뉴스",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkMHJFdnZkLVZaZVdlQmFCM1M0SXhUVFhPNkJlNVY4elJZeHVUYzlEUjNyN0tsa1RnRTdrOUlRZGR5X0ZHcU10a2pSbGpOOGQ1bVRlQVFsVUpmRFpwWmExcUN5Ym9wNDlSSEoyeEJSX1F5SUXSAXdBVV95cUxQMVBoQ1QwajRoa1paQmFlNm9DaWhpcmpaQUMxdDVyWXlmWkdJN2dVVl91WlRYdTdNWjU5c0lRSlItRmVralJUMVJXWUZmTENzMlItWDhtTDVsWURoZ0plZ3NzMGJ5VUZ0NjNVQnlSSGVDdHB3OWwzbw?oc=5",
+     "ts": "2026-12-26 14:29",
+     "lang": "ko"
+    },
+    {
+     "title": "스트라이브 CEO \"지금이 비트코인 역대 최고의 매수 기회\"",
      "src": "블루밍비트",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDX2ttTHlZWG5BY1Q4aUJNQS0wQWVEaVVPT2pLN29CczB6NlJobUJTdl9yb1VObnFlbkVNWkNfZElOUE5pOTlQVmlFa1RLVF9G?oc=5",
-     "ts": "2026-12-26 05:52",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xRURKNUU3TkxORHBwNHdNMDVBWGQ5aGJ3TkFHM1cyVzYzRFJuV285MzJ4eElscU9kUlVFczYtX2VvSXViS0xEMjNjQ290SWc2?oc=5",
+     "ts": "2026-12-26 14:17",
      "lang": "ko"
     },
     {
-     "title": "[뉴욕 코인시황/마감]비트코인 코인베이스 해킹 소식에 4만9000달러대 후퇴",
-     "src": "블록미디어",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zdHhzUTk5Q2JNQS1YTFZFMDl3azVZalFBbjk1RllacVU1THZHUk5GSzNpSS03UDBpY1FfTkxYbjJZRHl4a1Q2ZEI3TTRCMUtHQ1Z6eHlCTFc?oc=5",
-     "ts": "2026-12-26 05:27",
-     "lang": "ko"
-    },
-    {
-     "title": "[요즘투자] 비트맥스는 왜 비트코인 551.5개를 청산하고 테더로 갈아탔을까?",
-     "src": "저스트 이코노믹스",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04UHhkNUg0NnhFTDZ2c3MxR1c4YmpxTFY3QXpVeXQxV0lwMjlfblliYVVqMGtJOHVKQ25PUjlSYkJGR09DTXktbEhZeXlvNk8xU0FOWExWN0IzZEYtXzhN?oc=5",
-     "ts": "2026-12-26 04:51",
-     "lang": "ko"
-    },
-    {
-     "title": "월가로 진출한 비트코인…제도권 편입에 탈중앙화 정신 시험대",
-     "src": "블루밍비트",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tbXVLRGd6czl2TDVNRnM4bml6VXJQaHczaUF0WlVKekxhR1hoOVNnYUpEbExyc0I0cm9Oc0RVcjY2MmlXTEo2UkxXVkREaWdj?oc=5",
-     "ts": "2026-12-26 03:38",
-     "lang": "ko"
-    },
-    {
-     "title": "2026년 석유 ETF가 비트코인과 엔비디아를 압도했다. 2027년에는 뭐가 문제가 될까?",
-     "src": "Benzinga",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObUNiYl90WVlpMWRCRUxqVVp6R2dIV0g0d0Z1M1Q3WUhCTms0X1pMWHdNZ2tGM1M3dE9JNllwNC0yamk2NjZ5OXhNX1RlYi1VS1hpRGFsWjFNWUxCLUs1X2Jtaml4aWdCcGVDbHlkM2Fja2JzTTFtVWpyZnU5akQtWUgzTkU1aWhhU01hbzYxMlo5TklrVmlBNDhDSFgtREpEMlNleXVHMDNiUXo4TS1uMm91MGxxOUNIdktybWFLZk11YktJSnE1YUpWdFE?oc=5",
-     "ts": "2026-12-26 05:22",
+     "title": "스트라이브 CEO, \"지금이 비트코인 역사상 최고의 매수 기회일 수 있다\"",
+     "src": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RN3hHVEdaQUdaQXhtc3gtOHZPZk5NR3k5RmkwR0dwUE5sUG5lekVURzhQQlYwcDB2VUx0azNQaTUxQk1QYjFZaFlUR2MzbnlHakg2NA?oc=5",
+     "ts": "2026-12-26 14:18",
      "lang": "en",
-     "orig": "This Oil ETF Crushed Nvidia and Bitcoin in 2026. What Could Go Wrong in 2027?",
-     "real": "https://www.benzinga.com/etfs/sector-etfs/26/12/64441097/this-oil-etf-crushed-nvidia-and-bitcoin-in-2026-what-could-go-wrong-in-2027"
-    },
-    {
-     "title": "비트코인의 2026년 최고 거래일 5선: 숏스퀴즈, 국채 매입, 양자 완화",
-     "src": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LYzQ2OHdGSGRtNlNrNjhXcmhyQ3NfRklfVjVnYU9NeHgzX2pQSDEtTHBDVk5ra1kxRTlxWU5MSUtBUTcyRU9vUEIwSk9kbzg0QTh3WURPZE8?oc=5",
-     "ts": "2026-12-26 05:15",
-     "lang": "en",
-     "orig": "Bitcoin’s 5 Best Trading Days of 2026: Short Squeezes, Treasury Buybacks and Quantum Relief",
-     "real": "https://cryptonews.net/news/bitcoin/33947537/",
+     "orig": "Strive CEO Says Now May Be the Best Buying Opportunity in Bitcoin History",
+     "real": "https://en.bloomingbit.io/feed/news/127392",
      "ko": {
-      "sum": "2026년 비트코인 일일 상승률 상위 5위 사례 정리함. 9월21일 기관 매수세와 숏 청산으로 6.70% 상승해 $87,374까지 도달함. 8월19일 미 재무부가 국채 바이백 규모를 $2B에서 $4B로 확대 발표하며 7.13% 급등함. 8월21일 기관 자금 유입이 이어지며 7.28% 상승, 비트코인 ETF에 $606M 순유입 기록함. 12월6일 OpenAI·Anthropic의 양자컴퓨팅 위협 완화 발표와 과매도 반등으로 7.86% 상승함. 이러한 급등들은 금리 인상, CLARITY 법안 무산 등 악재에도 불구하고 발생함.",
+      "sum": "Strive CEO Matt Cole가 현재 비트코인 역사상 최고의 매수 기회일 수 있다고 주장함. 비트코인이 200주 이동평균선보다 약 40% 낮게 거래되고 있음. 양자컴퓨팅 우려 완화와 금리인상 사이클 종료 임박이 장기 투자자에게 매력적인 매수 기회를 제공할 수 있음.",
+      "quotes": [
+       "\"양자 위협은 극복될 수 있고, 금리인상 사이클이 종료에 임박했다\" — Matt Cole"
+      ]
+     }
+    },
+    {
+     "title": "비트코인 주말 변동폭의 78%는 지워진다...추세 역행 전략 유효할까 (BITSTAMP:BTCUSD) by realtrademaster",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRVdCQjBfZk1LVDdOZ1BBSk0tYUYxRFZTOUVkV1ZuSXA5aHhZWXJYdHJtSVlrTzlrM3Z1YjJQNXhzbFpXMk9kN0xOS1ZHemtSREU4UUVhc1hGT19QZ294YW1XODNGa2ppYVlqVmhyQjNRQ0tkaXNvbmQ1MHNfQVllSFVhMXVjeXZlajhESEE4c09QZXVDNXJvQm9oaGgweG1TN1Vr?oc=5",
+     "ts": "2026-12-26 13:00",
+     "lang": "en",
+     "orig": "78% of Bitcoin's Weekend Moves Get Erased. Fade Them? for BITSTAMP:BTCUSD by realtrademaster",
+     "real": "https://www.tradingview.com/chart/BTCUSD/cbqArld9-78-of-Bitcoin-s-Weekend-Moves-Get-Erased-Fade-Them/",
+     "ko": {
+      "sum": "2017년 9월부터 2026년 12월까지 486주말 동안 비트코인의 주말 움직임 중 78%가 5일 내에 사라짐. 작은 주말 움직임은 주중 움직임과 유사하게 73%의 비율로 사라지므로 주말 자체는 약 5포인트만 추가함. 주말 움직임 추적 거래는 156승 164패로 기대 이상의 수익을 얻지 못함. 큰 주말 움직임(평균 일일 범위보다 큼)은 38%의 경우에만 5일 내에 반전됨.",
       "quotes": []
      }
     },
     {
-     "title": "사토시 나카모토 미스터리가 갑자기 심해지자 비트코인 가격 2027년 대규모 '충격'에 대비",
-     "src": "Forbes",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUk9hVjFocW9UbkNLTU1yVFBMVk5LQmdlNV81QWlfQTF1ZVBFejJxZkhkRzVjUUNDUGJWQjJXUVZUNlVmQi1ZZVhCLWN3RG1WbUEzMUNuenlvOWY5WEFkTGxud2d3eThKaDdRekxPem5yLTk1TUZacjZLdDR4WVRUNEdhYVdNTnFuMHdibThBMEFrMEJVMERVck9hRWhXM0IzT19ONnJ4eFhIUXluc0tFV0NhQzc3SXpZYXVSaHVHYTA5b2h6VXdIV1JzVnZnTmtOQ3E1Yi1tZTNEY2FV?oc=5",
-     "ts": "2026-12-26 05:07",
+     "title": "엘살바도르, 30일간 비트코인 153만 달러 추가 매입 🇸🇻",
+     "src": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVTRtT3ZHcF9rUVpSWGNJYmEtMHVxZE9KUzBjbnNNd2lsX0hQT25IbThiUFhsbGlJWGJGZnFncVBoQTkwUUNSaEpiajNjeHJUY3ZWaHhKOWpXbHo4Uk42eXFUcHF3eFdDbTNtNTJvTU9WT24ycDJkX3Y4d3ptdl9hWXYxTGJ3X1JqS0Z0dWhqZTVEUTQtaExaUVdTbnNId1ZqV09rdjlqazg?oc=5",
+     "ts": "2026-12-26 12:51",
      "lang": "en",
-     "orig": "Satoshi Nakamoto Mystery Suddenly Deepens As Bitcoin Price Braces For Massive 2027 ‘Shock’",
-     "real": "https://www.forbes.com/sites/digital-assets/2026/12/25/satoshi-nakamoto-mystery-suddenly-deepens-as-bitcoin-price-braces-for-massive-2027-shock/"
+     "orig": "EL SALVADOR ACCUMULATES $1.53M IN BITCOIN IN 30 DAYS 🇸🇻",
+     "real": "https://www.moomoo.com/community/feed/el-salvador-accumulates-1-53m-in-bitcoin-in-30-days-117850578092037"
     },
     {
-     "title": "비트코인 가격 전망: 지속되는 순유출에도 BTC가 크리스마스 랠리를 이어갈 수 있을까?",
-     "src": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42Z2lpX0pBdGF5aFBTMGJMSWVuMUdpa3ppUFVTOVlqMEk1QkEtN0RZVDBwd3FPOUdzTlJ5WVM5QUkzblB6ckdaakhvbDdzNUxONmdUNUxNRWo?oc=5",
-     "ts": "2026-12-26 05:05",
+     "title": "비트코인 데스크로스, 48% 하락 후 4만5,414달러에서 발생 (CRYPTO:BTCUSD) by AuricVerse_HQ",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV18xaG1YNUhnOEU0dUJQWlVWR3lqOUJDUGpUbl83dVFhZ2JFT1czOHVSYlZPQ0ZDalpIeUdrSmpsdVd3TjQ0bElvRjRreG9ndXZyWm54NV93M1B2VWJUU0ozNll2UWQtQ3d6U2E0UHVzRTlUS0ZzOGRrLW90cnJ3VnRNLVk4MUc2WGd5QUlhcVpRbTV2YzdrczhBR1VFclpCMFJfNFZB?oc=5",
+     "ts": "2026-12-26 12:21",
      "lang": "en",
-     "orig": "Bitcoin Price Prediction: Can BTC Extend Its Christmas Rally Despite Persistent Outflows?",
-     "real": "https://cryptonews.net/news/bitcoin/33947241/",
+     "orig": "Bitcoin's Death Cross Came at $45,414, After a 48% Drop for CRYPTO:BTCUSD by AuricVerse_HQ",
+     "real": "https://www.tradingview.com/chart/BTCUSD/iRXrZWZh-Bitcoin-s-Death-Cross-Came-at-45-414-After-a-48-Drop/",
      "ko": {
-      "sum": "비트코인이 크리스마스에도 거래를 이어가며 $49,714 부근까지 반등함. 20일 EMA($48,649)와 0.382 피보나치 되돌림선($48,728)은 회복했으나 50·100·200일 EMA 아래 머물러 매도세 우위 구조 지속함. 주요 저항선은 $51,201(0.5 피보나치)이며 돌파 시 $53,674, $55,737, $57,195까지 상승 가능성 제기됨. 미결제약정이 $38.85B(약 780,530 BTC)로 증가, 시가총액 대비 비율 3.88%로 레버리지 과열 신호 나타남. 선물 순유출이 약 -$47.75M으로 지속되며 9월 $85,000에서 12월25일 $49,747까지 하락한 데 따른 시장 경계감 반영함.",
+      "sum": "비트코인의 데드크로스가 48% 하락 후 2024년 12월 4일 $45,414에서 발생함. 1일 후 저점이 나타났고 12월 9일까지 25% 반등함. 2014년 이후 12개의 과거 사례 중 90일 후 가격이 더 높았던 경우는 58%이며, 무작위 90일과의 차이는 1%에 불과함. 첫 50일 이동평균선 하단 종가는 데드크로스보다 43일 먼저 $81,315에서 나타남.",
       "quotes": []
      }
     }
    ],
-   "cbPrem": 0.007882919284818435,
+   "cbPrem": -0.005187259033534453,
    "etf": {
     "days": [
      {
@@ -1114,7 +1120,7 @@
     "sum5": 20.2,
     "sum7": -350.8,
     "streak": 2,
-    "fetched": "2026-12-26 06:15",
+    "fetched": "2026-12-26 14:39",
     "stale": false,
     "src": "Farside Investors"
    },
@@ -1301,7 +1307,7 @@
      46657.7,
      49349.8,
      49439.8,
-     49445.1
+     48973.0
     ]
    },
    "tags": [
@@ -1311,29 +1317,25 @@
      "p": 7
     }
    ],
-   "brief": "비트코인 ETF 2일 연속 순유입 가운데 코인베이스 해킹·기관 청산 뉴스 혼재. 선물 펀딩비 연 10.95% 양수·미결제약정 소폭 증가로 롱 과열 중. 옵션 맥스페인 48k(현재 49.4k)로 상단 거리 발생."
+   "brief": "ETF 연속 순유입 및 기관 강세 주장(스트라이브 CEO) 상황에도 현물 소폭 유출. 하이퍼펀딩(+2.87% APR)에서 음수펀딩(-4.86e-06)으로 급변, 과열 완화 단계 진입. 맥스페인 48000달러 대비 현재가 1% 상단, 단기 옵션 불리."
   },
   {
    "sym": "ETH",
    "name": "이더리움",
    "cg": "ethereum",
    "market": {
-    "price": 1574.31,
-    "mcap": 192593107018.0,
+    "price": 1559.45,
+    "mcap": 190780535717.0,
     "rank": 2,
-    "vol": 8808587632.0,
+    "vol": 8927780923.0,
     "high24": 1622.91,
-    "low24": 1545.47,
-    "ch24": 1.76666,
-    "ch7": 4.9939,
-    "ch30": -6.556,
+    "low24": 1552.81,
+    "ch24": -0.91347,
+    "ch7": 0.0815,
+    "ch30": -8.0957,
     "ath": 4946.05,
-    "athPct": -68.17037,
+    "athPct": -68.47069,
     "spark": [
-     1526.791147,
-     1514.810256,
-     1561.417074,
-     1557.467067,
      1566.316793,
      1574.919922,
      1566.887067,
@@ -1413,181 +1415,185 @@
      1588.26486,
      1572.985672,
      1569.991487,
-     1576.039904
+     1576.039904,
+     1586.019521,
+     1587.899111,
+     1589.791261,
+     1561.910787
     ],
-    "sparkEnd": 1798233340773,
+    "sparkEnd": 1798263571981,
     "sparkStepH": 2,
-    "krw": 2098560.0
+    "krw": 2078794.0
    },
    "hl": {
-    "funding": 1.25e-05,
-    "fundingApr": 10.950000000000001,
-    "oiUsd": 1033570762.3800001,
-    "mark": 1574.2,
-    "basis": -0.04381258373601371,
-    "vol24": 598084735.9831305
+    "funding": -2.023e-06,
+    "fundingApr": -1.7721479999999998,
+    "oiUsd": 1013764034.871,
+    "mark": 1559.3,
+    "basis": -0.0570443343439031,
+    "vol24": 645577283.9302704
    },
    "okx": {
-    "funding": -4.20163696499e-05,
+    "funding": 4.21979009133e-05,
     "nextFunding": null,
-    "oiUsd": 1096009709.1273024,
-    "oiCcy": 696277.0530000015,
-    "lsRatio": 1.96,
-    "oiChg24": 4.769501159696343
+    "oiUsd": 1059621126.8134022,
+    "oiCcy": 679549.2380000014,
+    "lsRatio": 2.11,
+    "oiChg24": -0.7119858869635731
    },
    "options": {
     "nearest": {
      "exp": "2026-12-26",
-     "days": 0.4,
+     "days": 0.1,
      "maxPain": 1540.0,
-     "callOi": 9601.0,
-     "putOi": 8172.0,
-     "pcr": 0.85
+     "callOi": 10003.0,
+     "putOi": 8583.0,
+     "pcr": 0.86
     },
     "major": {
      "exp": "2027-01-29",
-     "days": 34.4,
+     "days": 34.1,
      "maxPain": 1700.0,
-     "callOi": 154694.0,
-     "putOi": 179096.0,
-     "pcr": 1.16
+     "callOi": 154852.0,
+     "putOi": 183210.0,
+     "pcr": 1.18
     },
-    "pcr": 0.76,
-    "underlying": 1573.9,
+    "pcr": 0.77,
+    "underlying": 1558.24,
     "expiries": [
      {
       "exp": "2026-12-26",
-      "days": 0.4,
+      "days": 0.1,
       "maxPain": 1540.0,
-      "callOi": 9601.0,
-      "putOi": 8172.0,
-      "pcr": 0.85
+      "callOi": 10003.0,
+      "putOi": 8583.0,
+      "pcr": 0.86
      },
      {
       "exp": "2026-12-27",
-      "days": 1.4,
+      "days": 1.1,
       "maxPain": 1560.0,
-      "callOi": 5353.0,
-      "putOi": 3478.0,
+      "callOi": 5891.0,
+      "putOi": 3818.0,
       "pcr": 0.65
      },
      {
       "exp": "2026-12-28",
-      "days": 2.4,
+      "days": 2.1,
       "maxPain": 1580.0,
-      "callOi": 6482.0,
-      "putOi": 3568.0,
-      "pcr": 0.55
+      "callOi": 8774.0,
+      "putOi": 3736.0,
+      "pcr": 0.43
      },
      {
       "exp": "2026-12-29",
-      "days": 3.4,
-      "maxPain": 1620.0,
-      "callOi": 263.0,
-      "putOi": 524.0,
-      "pcr": 1.99
+      "days": 3.1,
+      "maxPain": 1580.0,
+      "callOi": 1198.0,
+      "putOi": 1405.0,
+      "pcr": 1.17
      },
      {
       "exp": "2027-01-01",
-      "days": 6.4,
+      "days": 6.1,
       "maxPain": 1500.0,
-      "callOi": 28490.0,
-      "putOi": 45436.0,
-      "pcr": 1.59
+      "callOi": 28793.0,
+      "putOi": 46089.0,
+      "pcr": 1.6
      },
      {
       "exp": "2027-01-08",
-      "days": 13.4,
+      "days": 13.1,
       "maxPain": 1500.0,
-      "callOi": 15819.0,
-      "putOi": 11724.0,
-      "pcr": 0.74
+      "callOi": 16361.0,
+      "putOi": 11831.0,
+      "pcr": 0.72
      }
     ]
    },
    "news": [
     {
-     "title": "이더리움(ETH) 1,610달러 반등…1,630~1,650달러 저항대 뚫을 수 있을까",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSRDVfYjYtTmVuUGxHV3g0YktpWHFDd09vSEp6aFBlNUhTNnZXbTRjclZ1MVREYVFEODY0NmEtQVhPNkJwdWZqNnRXbjVJQlQ0dmhXM1EwVzF0TGhnWlNwTGJNSS02ek0?oc=5",
-     "ts": "2026-12-26 05:18",
+     "title": "이더리움 현물 ETF, 올해 운용자산 58% 급감",
+     "src": "블루밍비트",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmcHVydzR1YS1kUW9QQnlWenJrM1QtTGpvYmhYeGFUZVZLd1FHeTFBSVVldlF0Q0NCZWFmam14RUJZTjVrNF8xOFkyVnRyVzMz?oc=5",
+     "ts": "2026-12-26 13:26",
      "lang": "ko"
     },
     {
-     "title": "[모닝 시세브리핑] 암호화폐 시장 상승세… 비트코인 49,442달러, 이더리움 1,576달러",
+     "title": "[오후 뉴스브리핑] 고래, BTC 5105개로 ETH 16만4145개 교환 外",
      "src": "토큰포스트",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UT19zUThWNDFidGxVVlJQRTA3NFZhdExIcWd2V2FpUXpVd0hMbDU3YnNRU2d3b01YQ0toMkhoRS16eW5XM0JPSHllRDg4bFB1TThrVDhjTnDSAV5BVV95cUxNOWNQZGpvYjctWndIZ0g5S0V4cTZSdVZUWExTZThLOXRjN2UtTGRZNVl2akhBQlQwcTF5NzlZaXo4UGZidU1YaVp0ZlFoMVo1NUhNZThxZHNBcUZxaHVB?oc=5",
-     "ts": "2026-12-26 05:01",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRRFlCcmo4X2JFdEw0aWNiOGE2Q21SS3dXcVFzeF9IZ0I3RXNVZGZHV3lCcXU3UDdrdHRRdzZlVV90RTg4NTlpcHo1LUU2Vkp2ZXBzT19mLVrSAV5BVV95cUxPY0dNbnRmejVzLXBiTFlna0RZTk1PMTlLQ281TDM4OXJQbElydjluZXNPd0ZudkVtZE1yc1JfMmNGZG5VaEpFLTJwNUxMeHRWNThDOERnTkpwd3dpUVJ3?oc=5",
+     "ts": "2026-12-26 12:03",
      "lang": "ko"
     },
     {
-     "title": "이더리움(ETH) 스테이킹 리도, 런치노드 인프라 침해에 검증인 전량 선제 종료",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhaDI1M04xS0JabGNaZVJocXFGNU16X3R5eEtYb0dlcnZRZEYxWm1OaVBqeHZxaVh2X1lEZkhxZkNTTHF4ak9JRVNOZTNtOEZVNGZaaEQ2VENfZVBxWXk1ZXo4NG81TjQ?oc=5",
-     "ts": "2026-12-26 04:11",
-     "lang": "ko"
-    },
-    {
-     "title": "이더리움, 1610달러 접근…상승 통로 상단 저항",
+     "title": "[오후 시세브리핑] 암호화폐 시장 혼조세… 비트코인 49,522달러, 이더리움 1,571달러",
      "src": "토큰포스트",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IMU5falpmeWpkSHpKS2VYUmE0YS1IN09JS3FZNXVSRHQzanlLdDVQMVlJdTV0UmVLa1BkdmZBSXRaeU13Rl9KcjFwUWZzYVNUV2JxSkRLa0Q2MVdYZjBxctIBZkFVX3lxTFBqbWNES25fOXNYY05pODRNZVBNQmIxbS1nOXE1TldHb1lXYzZRcHNRZTU3QzFrN0lKRkVlMnZTNWV4OFl3YXU2TWFjOEI1TU5oeGdlZEhiMm9IaVZjSWZOdjlnTG9EQQ?oc=5",
-     "ts": "2026-12-26 03:17",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Hel9ZYWRfQnJKeEVHN3VsVHZ0STBaMGRSYnZOTW5jZnJtOVV2eUZ5NFVBLVBDazV1TzlHWW1HaXRkbm1sM0ZpZmg2YkJDYzJMdXZoUC1KUTLSAV5BVV95cUxNamU5ak11TzU2TGxSOXBILV9xYW8ydTd4XzM0VjBJYkJMeWxrUFZzSU41SGp0UGZ5Wmx5QTBkeFdPdzlCZFZzNmdXcEtPY3lLcjBfWnR5eDRvMmIxSy1n?oc=5",
+     "ts": "2026-12-26 12:02",
      "lang": "ko"
     },
     {
-     "title": "런칭노드 보안 침해: 리도의 이더리움 스테이킹 풀",
-     "src": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zSWZ1WENlRFExSFNpTlZnRV8tTm1DUmdqVXJwbTJORy1YaUptcGM5VEVNR3J5MmNEQ2hvUU92VHZvdXBaUGJ4T2R1TXFoaTRfMWhSRW9oeTV2QQ?oc=5",
-     "ts": "2026-12-26 05:15",
-     "lang": "en",
-     "orig": "Launchnodes Security Breach: Lido’s Ethereum Staking Pool",
-     "real": "https://cryptonews.net/news/security/33948705/",
-     "ko": {
-      "sum": "Launchnodes 인프라에서 보안 침해 발생, Lido 이더리움 스테이킹 풀 내 예방적 검증인 탈퇴 조치 시행함. 2026년 12월25일 확인된 보안 사고 대응 차원에서 Launchnodes가 검증인을 다른 노드 운영사로 이전·통합하는 절차 진행함. 조사 결과 검증인 키 접근이나 슬래싱 위험 증가 정황은 확인되지 않음. 검증인 통합 작업은 대기열 문제로 약 20일 소요될 것으로 예상됨. 이용자 조치는 불필요하며 Lido 측이 자산 보호를 위해 상황을 관리 중임.",
-      "quotes": []
-     }
+     "title": "[속보] 비트코인 5만 달러 돌파…장중 5만651달러 찍고 5만 달러선 등락, 이더리움 1.7%↑",
+     "src": "CBC뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9USVRmNndkUGdDOS1JM2ZDREoxN3V2ZXlMS3lxSzFHbmFBM3FqeFE1TEEtd0pZVVVqYU9UdjloX2k2U3E3YjNNNmY0LWZtZ3ZUeUh1UGhjNlV4NGxCZ2V5UzViTExCWVky?oc=5",
+     "ts": "2026-12-26 10:52",
+     "lang": "ko"
     },
     {
-     "title": "고래가 $53.75M USDC로 33,874 ETH 매수, 모두 인출",
-     "src": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwTDQ3dHVZTkRmUEdFU3F0ODdIZWFqazlOWjN5V3dPbTdsRUhHTm1mRXRNTzNWenQ2cTVkU01COEdKZ20yRmxJV0JyNDZuWjlLTXVfQnU4SjlnUQ?oc=5",
-     "ts": "2026-12-26 05:05",
-     "lang": "en",
-     "orig": "Whale Spends $53.75M USDC on 33,874 ETH, All Withdrawn",
-     "real": "https://cryptonews.net/news/ethereum/33947879/",
-     "ko": {
-      "sum": "한 고래 투자자가 Coinbase에서 $53.75M 상당의 USDC를 인출해 ETH 33,874개를 매수함. 매수 가격은 ETH당 $1,587로 집계됨. 해당 거래는 온체인 분석가 @lookonchain에 의해 포착·보고됨. 대규모 거래로 시장 유동성과 가격 변동성에 영향 줄 가능성 제기됨. 고래의 이더리움 추가 매수는 향후 가격 상승 기대 또는 전략적 포지셔닝 신호로 해석됨.",
-      "quotes": []
-     }
-    },
-    {
-     "title": "이더리움 vs 솔라나: 2027년 더 큰 반등을 주도할 코인은?",
-     "src": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVVN5SEVvUzZzME9zX2JKd3pYSnlCX0dQVFM4ZDMwbkdlSVdlM2RmaF9teGhsS0tfanNGSXI5RkNfTFlLNDg1VVhSWTBGdzFjei10bVc2UGxuVDJRQUZ2Rjg0SERUMVFGT05WOElCaE9uanlIeHZicDJjOEo1YTdoT21iMkFoOWhkNXdrVktKMXlBUUVzcUQxZG9nU0xkYW9zeUVaWFdPeURrNXo1eGhmNEFaRTN2NXJfc0xkcDcyLTlUajg?oc=5",
-     "ts": "2026-12-26 04:07",
-     "lang": "en",
-     "orig": "Ethereum or Solana: Which Could Deliver the Bigger Recovery in 2027?",
-     "real": "https://247wallst.com/investing/cryptocurrency/2026/12/25/ethereum-or-solana-which-could-deliver-the-bigger-recovery-in-2027/",
-     "ko": {
-      "sum": "이더리움($1,586)과 솔라나($61) 모두 1년 최저치에서 2주간 각각 9.4%, 7% 반등함. 2025년말 대비 이더리움은 48.7%, 솔라나는 52.5% 하락, 직전 비교 시점 대비 추가로 각각 10.3%, 12.7% 하락함. 12월24일 두 코인 모두 현물 ETF 순유입 전환, 이더리움 $36.4M·솔라나 $4.1M 기록함. 2027년말 기준 시나리오 분석 결과 베이스 시나리오에서 솔라나 107.1% 상승이 이더리움 53.8%보다 두 배 큰 회복 잠재력 보이나 달성 난도는 더 높은 것으로 평가됨. 이더리움은 Glamsterdam 업그레이드(2027년1월26일 예정)와 160만 ETH 출금 대기열, 솔라나는 거래량 43% 증가 및 인플레이션 완화안(Double Disinflation)이 회복 변수로 꼽힘.",
-      "quotes": []
-     }
-    },
-    {
-     "title": "이더리움 $1,610까지 반등했으나 $1,600대 저항으로 $1,300까지 내려갈 위협",
+     "title": "미국 이더 ETF, 2026년 자산 58% 감소...17억4,000만 달러 유출",
      "src": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yekktMVBaVm4wdHJQU0Y3US1LLXl3QW54R3pjYm9tR2JfVTA3U3hIYWJNR3J1cVZkVUVwdERFNXctN3dabEZDRmYza0l1bGlIamtYY1hPcGw0RnF3ZXA0ZkpuUDJMRjdzT1ozSkU5XzlaNy1Kc1E?oc=5",
-     "ts": "2026-12-26 03:21",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9TR3Jzc2RFSzZLVFJsTGtTbkcyNkNqenRRUGk5Y1g2VEdLZ0laT0ZudzVJWHE1MThLN0NIYm5jeXB5T3RnWjFadmNwczZoNE56bHdtVk1fakx0dzFTSmFJN2M5MkFQLXFfOUU2YUJkbHMwbmdCYkE?oc=5",
+     "ts": "2026-12-26 13:55",
      "lang": "en",
-     "orig": "Ethereum Rebounds to $1,610 but $1,600s Resistance Threatens Slide Back to $1,300",
-     "real": "https://finance.biggo.com/news/4fed06b1-56bc-4317-ba8e-d0d16533408d",
+     "orig": "US Ether ETFs Shed 58% of Assets in 2026 as $1.74 Billion Exits",
+     "real": "https://finance.biggo.com/news/920b2024-ec80-42da-8113-e52426cedda4",
      "ko": {
-      "sum": "이더리움(ETH) 11월 말부터 이어진 하락 추세선 돌파 후 약 $1,610까지 반등.",
+      "sum": "미국 현물 이더리움 ETF의 운용자산이 2025년 말 $17.95B에서 2026년 $7.5B로 58% 급락하여 약 $1.74B가 순유출됨. BlackRock ETHA가 $1.77B 순유출, Grayscale ETHE가 $488M 순유출을 기록한 반면 BlackRock ETHB는 $619.1M 순유입과 Grayscale 미니 트러스트는 $321M 순유입을 끌어들임. 연방준비제도의 금리 인상이 위험자산 수익률을 압박했고, 더 낮은 수수료와 스테이킹 수익을 제공하는 상품으로 기관 자금이 이동함. 12월까지 이더리움 ETF는 약 $191M이 유출되었고, 비트코인 ETF는 $1.70B이 유출되어 첫 연간 순유출 기록 중.",
+      "quotes": []
+     }
+    },
+    {
+     "title": "SBI, 1월 6일부터 엔화 스테이블코인 JPYSC 이더리움에서 이동 허용",
+     "src": "Startup Fortune",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc0RmMDZ0Skx4aXFtb1lPT3R2SVdKQUlIY1k4UHlibGpHYWh0Y29NWTBjUWVnX2M0SFpaRmRNZkY5QjlDMkFvb3VHY2ZtZVVXWVlSV0lIUkYycm4wWWItbFlYTjNPTk5IOEYxejFSRFhuYkhidDZKNzY3N1dXVkFhYlNvMzVuUkg4NkpNNEJIdzZFQmt4d1VtUG5qeTd6QQ?oc=5",
+     "ts": "2026-12-26 13:48",
+     "lang": "en",
+     "orig": "SBI Will Let Its JPYSC Yen Stablecoin Move on Ethereum From January 6",
+     "real": "https://startupfortune.com/sbi-will-let-its-jpysc-yen-stablecoin-move-on-ethereum-from-january-6/",
+     "ko": {
+      "sum": "SBI와 Startale이 JPYSC 엔 스테이블코인을 2027년 1월 6일부터 이더리움에서 외부 지갑으로 송수신할 수 있도록 함. 현재까지 토큰은 SBI VC Trade 계정 내에서만 사용 가능했음. 개인 및 기업 계정 보유자는 거래당 최대 999,999,999 JPYSC까지 수수료 없이 이체 가능함. JPYSC 공급량은 2024년 12월 24일 기준 약 ¥32.5B(약 $200M)로 ¥1조 단위의 달러 스테이블코인 시장에 비해 소규모임. 엔 신탁형 스테이블코인이 월렛을 통해 순환하면서 수혜자 추적이 불가능해져 세법 개정이 필요했으며, 일본 내각이 2027년 세제 개혁안에서 수혜자별 보고 요건을 삭제하기로 승인함.",
+      "quotes": []
+     }
+    },
+    {
+     "title": "미국 현물 이더리움 ETF 운용자산, 올해 58% 급감",
+     "src": "bloomingbit",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12cTM1OGt2NEVvLW1TMm00VUJpODNTeVBjVVZIeUk1Y3FodWY2dDZUV2xHdXRqSVdwU01GdlJ0QTJYb3VYOXQ4Q3dGeFE1bWNRdXBRRQ?oc=5",
+     "ts": "2026-12-26 13:27",
+     "lang": "en",
+     "orig": "US Spot Ethereum ETFs' Assets Under Management Drop 58% This Year",
+     "real": "https://en.bloomingbit.io/feed/news/127390",
+     "ko": {
+      "sum": "미국 현물 이더리움 ETF 순자산, 올해 58% 급감함. 12월 18일 기준 $7.5B로 작년 말 $17.95B 대비 크게 감소함. 올해 누적 순유출액 약 $1.74B 기록함. 10월 $1.61B, 11월 $1.49B 유출로 역대 최대·두 번째 월간 유출 기록함. 12월 11일까지 11주 연속 순유출 후 12월 14~18일 $47.8M 순유입으로 반등함. BlackRock ETHA는 $1.77B 유출된 반면 스테이킹형 ETHB는 $619.1M 순유입 기록함.",
+      "quotes": []
+     }
+    },
+    {
+     "title": "리얼리티 체크 | 이더리움 최대 유동성 스테이킹 프로토콜 중 하나, 보안 침해 이후 런치노드 검증인 철수",
+     "src": "BitKE",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12NUk0dXdYSEx5U0M1OU5ac1ZEZW16blhUZ1kwVFpCRllWd2JLWlAyVmp5VDFGc2Q2X0JsSldBOVF3dkMtSWJEWDJYcEFndGdGWnNLWHhYelpWbUpHTWVhZUlsaTlBMlo5SkpvbWpBZGk?oc=5",
+     "ts": "2026-12-26 13:00",
+     "lang": "en",
+     "orig": "REALITY CHECK | One of Ethereum's Largest Liquid Staking Protocols Exits Launchnodes Validators After Security Breach",
+     "real": "https://bitcoinke.io/2026/12/lido-exits-launchnodes-validators/",
+     "ko": {
+      "sum": "리도 파이낸스, 보안 침해 발생한 Launchnodes 운영 검증인 전원 퇴출 결정함. Launchnodes는 리도 스테이킹 생태계 내 검증인 운영 통해 이더리움 보안 및 보상 생성 담당함. 퇴출 대상은 검증인 1,164개, 약 185,305 ETH(약 $289M) 규모임. 해당 ETH는 다른 리도 운영사로 이전되며 약 20일 소요될 예정임. 이번 사건은 대형 스테이킹 프로토콜 내 개별 인프라 제공업체 보안 실패가 수억 달러 자산에 영향 미칠 수 있음을 보여줌.",
       "quotes": []
      }
     }
    ],
-   "cbPrem": -0.0027369892056317013,
+   "cbPrem": -0.0009999579130393066,
    "etf": {
     "days": [
      {
@@ -1657,7 +1663,7 @@
     "sum5": 59.8,
     "sum7": 97.0,
     "streak": 1,
-    "fetched": "2026-12-26 06:15",
+    "fetched": "2026-12-26 14:39",
     "stale": false,
     "src": "Farside Investors"
    },
@@ -1844,7 +1850,7 @@
      1500.36,
      1577.58,
      1573.56,
-     1574.51
+     1558.61
     ]
    },
    "tags": [
@@ -1852,31 +1858,37 @@
      "t": "ETF 주간 순유입",
      "c": "up",
      "p": 5
+    },
+    {
+     "t": "롱 쏠림 2.1",
+     "c": "warn",
+     "p": 4
+    },
+    {
+     "t": "맥스페인 괴리 +9%",
+     "c": "na",
+     "p": 3
     }
    ],
-   "brief": "이더리움 1,610달러 반등 시도 중 리도 스테이킹풀 보안 침해 보도. 선물 OKX 펀딩비 음수(-0.0042%)로 쏠림 부분 조정되나 HL은 여전히 양수. 옵션 LS비 1.16으로 풋 비중 증가. 맥스페인 1.7k(현재 1.57k) 하단 거리."
+   "brief": "현물 ETF 기관 자산 58% 급감(연 17.4억달러 유출) 대비 주간 순유입 신호 엇갈림. OKX 고펀딩(+4.22e-05)으로 롱 쏠림 심화(2.11배), 하이펀딩 주의. 맥스페인 1700달러 대비 -8.3% 괴리, 중기 약세 반영."
   },
   {
    "sym": "SOL",
    "name": "솔라나",
    "cg": "solana",
    "market": {
-    "price": 60.88,
-    "mcap": 36321704221.0,
+    "price": 59.83,
+    "mcap": 35697307335.0,
     "rank": 7,
-    "vol": 2078580359.0,
+    "vol": 1920392565.0,
     "high24": 62.61,
-    "low24": 60.26,
-    "ch24": 1.07699,
-    "ch7": 5.5546,
-    "ch30": -13.4852,
+    "low24": 59.56,
+    "ch24": -2.92202,
+    "ch7": 0.0066,
+    "ch30": -15.7389,
     "ath": 293.31,
-    "athPct": -79.2429,
+    "athPct": -79.60161,
     "spark": [
-     58.145408,
-     57.688236,
-     59.494727,
-     59.8117,
      60.15863,
      60.151221,
      60.201494,
@@ -1956,142 +1968,172 @@
      61.61156,
      60.946692,
      60.839552,
-     60.975443
+     60.975443,
+     61.20929,
+     61.342126,
+     61.309788,
+     59.940091
     ],
-    "sparkEnd": 1798233340773,
+    "sparkEnd": 1798263571981,
     "sparkStepH": 2,
-    "krw": 81143.0
+    "krw": 79763.0
    },
    "hl": {
-    "funding": -2.09753e-05,
-    "fundingApr": -18.3743628,
-    "oiUsd": 295574168.0736,
-    "mark": 60.84,
-    "basis": -0.07390983000737927,
-    "vol24": 144837564.13719994
+    "funding": -2.54396e-05,
+    "fundingApr": -22.2850896,
+    "oiUsd": 290314711.4632001,
+    "mark": 59.845,
+    "basis": -0.08181119978628582,
+    "vol24": 144731921.46957
    },
    "okx": {
-    "funding": -2.6671771019e-05,
+    "funding": -1.37082724977e-05,
     "nextFunding": null,
-    "oiUsd": 172012993.8340001,
-    "oiCcy": 2826371.900000002,
-    "lsRatio": 2.93,
-    "oiChg24": 3.4680384991369495
+    "oiUsd": 170443703.48360017,
+    "oiCcy": 2847372.2600000026,
+    "lsRatio": 3.01,
+    "oiChg24": -2.7580893823665242
    },
    "options": {
     "nearest": {
      "exp": "2026-12-26",
-     "days": 0.4,
+     "days": 0.1,
      "maxPain": 61.0,
-     "callOi": 3640.0,
-     "putOi": 2200.0,
-     "pcr": 0.6
+     "callOi": 3830.0,
+     "putOi": 2120.0,
+     "pcr": 0.55
     },
     "major": {
      "exp": "2027-01-29",
-     "days": 34.4,
+     "days": 34.1,
      "maxPain": 60.0,
-     "callOi": 93140.0,
-     "putOi": 71040.0,
+     "callOi": 93610.0,
+     "putOi": 71100.0,
      "pcr": 0.76
     },
-    "pcr": 0.61,
-    "underlying": 60.9303,
+    "pcr": 0.6,
+    "underlying": 59.884,
     "expiries": [
      {
       "exp": "2026-12-26",
-      "days": 0.4,
+      "days": 0.1,
       "maxPain": 61.0,
-      "callOi": 3640.0,
-      "putOi": 2200.0,
-      "pcr": 0.6
+      "callOi": 3830.0,
+      "putOi": 2120.0,
+      "pcr": 0.55
      },
      {
       "exp": "2026-12-27",
-      "days": 1.4,
+      "days": 1.1,
       "maxPain": 61.0,
-      "callOi": 260.0,
-      "putOi": 410.0,
-      "pcr": 1.58
+      "callOi": 870.0,
+      "putOi": 1440.0,
+      "pcr": 1.66
      },
      {
       "exp": "2027-01-01",
-      "days": 6.4,
+      "days": 6.1,
       "maxPain": 59.0,
-      "callOi": 15420.0,
-      "putOi": 18690.0,
-      "pcr": 1.21
+      "callOi": 16270.0,
+      "putOi": 18940.0,
+      "pcr": 1.16
      },
      {
       "exp": "2027-01-08",
-      "days": 13.4,
+      "days": 13.1,
       "maxPain": 61.0,
-      "callOi": 7740.0,
-      "putOi": 1040.0,
-      "pcr": 0.13
+      "callOi": 8860.0,
+      "putOi": 1340.0,
+      "pcr": 0.15
      },
      {
       "exp": "2027-01-29",
-      "days": 34.4,
+      "days": 34.1,
       "maxPain": 60.0,
-      "callOi": 93140.0,
-      "putOi": 71040.0,
+      "callOi": 93610.0,
+      "putOi": 71100.0,
       "pcr": 0.76
      },
      {
       "exp": "2027-03-26",
-      "days": 90.4,
+      "days": 90.1,
       "maxPain": 74.0,
-      "callOi": 222310.0,
-      "putOi": 114060.0,
+      "callOi": 222420.0,
+      "putOi": 114170.0,
       "pcr": 0.51
      }
     ]
    },
    "news": [
     {
-     "title": "카일 사마니, 팔콘엑스로 27만여 개 솔라나(SOL) 입금…헤이즈와 10만달러 내기 6일 남아",
-     "src": "제민일보",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vSTJSeGx1QXhZZnlYQmlMVVo4Z3lhWEN4RFNnWkozeFZOV0NjTk9uQ1hRRU9WakE2LW1WazFHbUJRVXNua0pkd19XalpHZHdLR3lSR21qLWVpYVZCWVVFSlc4bS1MNDA?oc=5",
-     "ts": "2026-12-26 03:10",
+     "title": "비트코인 49,000달러 아래로 하락, 솔라나 60달러 돌파 실패",
+     "src": "민심뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5GLTRUNFFORHA2Yy1jc1EycGNrRVNEZW5Cb0dneFBrMFRHV0ZBX2RHLVRmX1dTUnBHU3ZSNk81SFNrc0pCcDVwSlJhS29VODRnbmxOYWI3LUpMTW8zMXdnWkVGdElhQUJQdk5HNk13?oc=5",
+     "ts": "2026-12-26 14:21",
      "lang": "ko"
     },
     {
-     "title": "카일 사마니, 솔라나(SOL) 17만489개 팔콘엑스 입금",
-     "src": "토큰포스트",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXa3JLelJ0cy1ONE9JLXRNTS15c2huc1JtaWQwZ0FNbllwa2I2Q1NSeG5hVnc2X2l6NjNDeVE1d21POGZTNG5ZMEpuMl9XeWxwNGJDZTBuSHLSAV5BVV95cUxQSFBNSFM2Zmp3UFlPTGd2YU5Wbkx5c3ZvQUtNdkNmQ2dUUkQydzZaMFdsVDFWaWNheW92b3ZqdXFTWHR4dWNkc1dnOGNuQnlPeDQyTVpvb3M5STFHUGZn?oc=5",
-     "ts": "2026-12-26 02:21",
+     "title": "비트코인 49,000달러 아래로 하락, 솔라나 60달러선 붕괴 (BTC, SOL, 가격)",
+     "src": "민심뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Fc1NMcm5TbjUteFlDVWE5RURrX0RPcjNKM3ZVX19tOVdYVV9JMUZINTQtVnoyQmFpMmVjaE5Sc000RXlvTWJsbWJWdHRNX1dHTW8tbWlCVVItdUdUV3NHMFlmRU54Q1EwUjVoRV9R?oc=5",
+     "ts": "2026-12-26 13:55",
      "lang": "ko"
     },
     {
-     "title": "엑스알피·솔라나, 알트코인 ETF 자금 유입 주도…지캐시·하이퍼리퀴드도 급부상",
-     "src": "블루밍비트",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5U2c3cmpsakVNT2psZmluQ25BYlo3R2kxTnlpU0FmcFc3NUJsNUtOTmZyRzFtbFp3bHRzdVgzeE5jUUNMMXVwc2F3Um1wT1Rk?oc=5",
-     "ts": "2026-12-26 00:52",
+     "title": "비트코인 4만 9천 달러 하회, 솔라나 60달러 이탈… 시장 영향은? (+BTC, SOL, 가격, 하락)",
+     "src": "민심뉴스",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nMDJPNDNsX3BTX01jMlp4VGxaM2xwVXVUNGYtOHp3TEpNblFqLWU2NEhhNVRvbGpUNGJQQzRwbEVlYldxX1hMeTR2RHFqQzFWcmd0R21LLUFsRDhuRlhVeDZ1MFg1dVFRZGNsSGhn?oc=5",
+     "ts": "2026-12-26 13:30",
      "lang": "ko"
     },
     {
-     "title": "이더리움·솔라나, 기술 진전에도 수익 연결 과제",
-     "src": "토큰포스트",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5nM2Fjb1RrekljVFRWWmVENmY4dUZrNjdlSWEwTmxET3ZoeENFS21Xc3lhS2lQMVlNZ19qUWxRY1ZxVG9kYl9TdDFaV29wbWpvbHJheDZIQVFsM1HSAWBBVV95cUxPQXRIaHFsNnBtTzF6MWFBVHpERUpyOVFEMEd2RXBkSnJqVjRZOC1RSEdkOGpEWThwQWhnZFRlNDBRMV90b21rMUNMYU0yRE00cmhWQm43TGtXNWNfYkx1UmY?oc=5",
-     "ts": "2026-12-25 23:53",
+     "title": "[시세] 캔톤(CC) 솔라나 타고 뛰었다…0.0860달러 지킬까",
+     "src": "코인리더스",
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBYakYxQ1lld0gwVWVrLVA4b0w0ZlJGaWwtUWxwQ2NXVDUyUWRlWVMxc0I0MkhubFdaTFk5WmhYQ0pmOVJ5ODRNcDhR?oc=5",
+     "ts": "2026-12-26 09:11",
      "lang": "ko"
     },
     {
-     "title": "SOL 올해 거의 50% 하락했으나 솔라나 거래량은 43% 증가",
-     "src": "AMBCrypto",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUplNXhqeVZISDl1ZnJKb1V3S3lobHlTT25DY2pNNkJudUpnbDBiTTRDVGdvMmdham1xOWx4eC1PYVF4QUxaTUdiTjhuLTBSWmdOOWwtVTBLNGR5cmJYc1otTk1TM1JMcDZiTGQ3MmJxNkt6WHczR3hDd19aS0YzLWhnTDZ1a0RGc3NJbTB0NDhhblNQdTMwVW9SQUppUGc?oc=5",
-     "ts": "2026-12-26 06:00",
+     "title": "솔라나 넥서스(SOLN) - $0.00002869",
+     "src": "Bleap",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9XZG1ITUJEZUw5Z0JrM1VVS3NaX0RmOFl5aHp3Q3pndUxpZmpmcEJaYVc4cHZpQmVhbjdIVFhWeERlOVI4M2Yxal9OREhBaUpCUGxlc2xFS05seW1jWEE?oc=5",
+     "ts": "2026-12-26 12:59",
      "lang": "en",
-     "orig": "SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43%",
-     "real": "https://ambcrypto.com/sols-price-fell-nearly-50-this-year-while-solanas-transaction-count-grew-43/",
+     "orig": "Solana Nexus (SOLN) - $0.00002869",
+     "real": "https://www.bleap.finance/trading/currencies/soln",
      "ko": {
-      "sum": "2026년 암호화폐 시장 전체 시가총액 약 40% 급락, 2022년 이후 최악의 해로 평가됨.",
+      "sum": "암호화폐 토큰 Solana Nexus(SOLN) 가격 정보 제공됨. 1 SOLN당 약 $0.00002869 수준으로 집계됨. Bleap 앱 통해 무수수료 매수·매도, 카드 결제, 저축, 스왑, 자체 보관 지갑 등 기능 제공된다고 소개함. 미 달러 대비 SOLN 환산 비율 및 유로·브라질 헤알·멕시코 페소 등 타 통화 환산 수치 제시됨. 관련 코인 목록 및 다양한 해외송금·결제 서비스 비교 기사 다수 함께 소개됨.",
       "quotes": []
      }
     },
     {
-     "title": "예측: 체인링크가 $100에, 솔라나가 $1,000에 도달하려면 무엇이 필요할까?",
+     "title": "솔라나 가격 올해 거의 50% 하락...거래 건수는 43% 증가",
+     "src": "Cryptonews.net",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53OWlNcXFuekFDWVhUelgxV2lxelJVT20wU0V3VDFQTGdpZUdja25pbXRXeDVBZGZpVjJBNzVST05MUnpVbGsxSDdtY0pNZW05WGNkNHBUdXoxdw?oc=5",
+     "ts": "2026-12-26 09:00",
+     "lang": "en",
+     "orig": "SOL’s price fell nearly 50% this year – While Solana’s transaction count grew 43%",
+     "real": "https://cryptonews.net/news/altcoins/33948974/",
+     "ko": {
+      "sum": "2026년 암호화폐 시장, 2022년 이후 최악의 해로 기록될 전망임. 전체 시가총액 약 40% 감소, $1.13조 이상 증발했고 BTC가 손실의 60% 차지함. SOL 가격은 올해 약 50% 하락했으나 솔라나 네트워크 비투표 거래량은 43% 증가해 320억 건 돌파함. 올해 하루 거래량 1억 건 이상 기록일이 86일로 2025년 0일 대비 급증함. 토큰화된 미국 부동산 자산 솔라나 블록체인 상장 및 두바이 기반 Stake사의 솔라나 첫 토큰화 자산 발행 등 실물자산(RWA) 활용 확대도 나타남.",
+      "quotes": []
+     }
+    },
+    {
+     "title": "솔라나, 포스트 양자 메인넷 2027년 2월 출시",
+     "src": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVjFhZllPQko2R0VLMHI5TWw3elZQdmZwZXJ6V2hWcHp4Y3pFYU9EOWpBSkNMMzZTajVqMENJMi1maUMwUWV0VDVDSmZIQnJab1llMm1uenl4a3hkcmRkN2U3di1TaDZabzM5bF84LWo2TDlPaERhY2hhQklJdEZMb3VsWUxDTWNSeGRGUXBiSkJMcXYxTjBKXzdpNUx4TndTcEdadk8tb0JIdE1MVkE?oc=5",
+     "ts": "2026-12-26 06:00",
+     "lang": "en",
+     "orig": "Solana: Post-quantum mainnet launches - Feb 2027",
+     "real": "https://www.tradingview.com/news/coinmarketcal:36c3c5a74094b:0-solana-post-quantum-mainnet-launches-feb-2027/",
+     "ko": {
+      "sum": "솔라나, 2027년 2월 포스트퀀텀 메인넷 출시 예정임. 양자컴퓨터 공격에 대비한 보호 기능을 실제 네트워크에 적용하는 업그레이드임. 보호 대상은 거래 서명 검증 과정과 네트워크 합의 과정 두 부분임. 소비코 그룹의 자산 토큰화 검토, GetStake의 200만 명 이상 부동산 이용자 온체인화, 한국 모바일 사업 계획 등도 함께 언급됨.",
+      "quotes": []
+     }
+    },
+    {
+     "title": "전망: 체인링크 100달러, 솔라나 1,000달러 도달하려면 무엇이 필요할까?",
      "src": "24/7 Wall St.",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaHBzOHlLVzM4eEtYcmJ2X3l0dWpTLURpM0VtMkxRdXR3d01zTjg0T3hQTFM4dnFOSWZhZVg1RkFZXzNXMjVHdTZHWGQ4SXg2ZzJmSVNLTUZkdmVSYTNteEN6VWhaelhJWFVCQXpjSWpaNW9POWVRckxFYlZqYTdsU1dDM1hJaVhzb3R4UEVSNzZ5SlR1cUxKUTZxeHNHSWJ5MTdkbjhzaHhIMzRKSVhjQ0Zja3VtVmxoZHNVRElsaDFRQUZQcXJZWTR3?oc=5",
      "ts": "2026-12-26 05:49",
@@ -2102,35 +2144,9 @@
       "sum": "체인링크(LINK) $7.86, 솔라나(SOL) $61 거래, 연초 대비 각각 35.6%·50.7% 하락.",
       "quotes": []
      }
-    },
-    {
-     "title": "솔라나 가격 전망: SOL 약세 모멘텀 약화되며 $68 목표",
-     "src": "Cryptonews.net",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50dGVVYmw5Q0xGX1g4bFZQSEtfZnN4T0V5anZiOU00bUY2b0EtRUhid3FUcTJTczBBZ3lVSFAyTlF4RjVWb0M3X3BoNTRJR0lPTXBvd2U1b0FYclk?oc=5",
-     "ts": "2026-12-26 05:15",
-     "lang": "en",
-     "orig": "Solana Price Prediction: SOL Targets $68 as Bearish Momentum Begins to Fade",
-     "real": "https://cryptonews.net/news/analytics/33947782/",
-     "ko": {
-      "sum": "솔라나(SOL) 12월 저점 $52.84에서 반등해 현재 약 $61.73 거래, 20일 이동평균선 $60.54 회복.",
-      "quotes": []
-     }
-    },
-    {
-     "title": "2026년 솔라나 지갑 옵션 TOP 10",
-     "src": "FinanceFeeds",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LSXN5TEwzYXBEMkRhNzhBcFIwQ0VuVmZLbTcwazR2QmFEZ2JrYmVISTg5Q21wNXFPcEs2ZEVwRk5pcng5LU9SUzJlUU5RVnJ4THRVWHhpWXZueFFQSU1RcDJzMk9HMDhDNzJ4dFhrMA?oc=5",
-     "ts": "2026-12-26 04:37",
-     "lang": "en",
-     "orig": "10 Top Solana Wallet Options in 2026",
-     "real": "https://financefeeds.com/10-top-solana-wallet-options-in-2026/",
-     "ko": {
-      "sum": "2026년 주요 솔라나(Solana) 지갑 10종 소개, 자체 보관형과 수탁형 지갑 구분 설명.",
-      "quotes": []
-     }
     }
    ],
-   "cbPrem": 0.0033639883656233494,
+   "cbPrem": -0.0004867957586252025,
    "etf": {
     "days": [
      {
@@ -2184,7 +2200,7 @@
     "sum5": -2.3,
     "sum7": -2.3,
     "streak": 1,
-    "fetched": "2026-12-26 06:15",
+    "fetched": "2026-12-26 14:39",
     "stale": false,
     "src": "Farside Investors"
    },
@@ -2371,14 +2387,14 @@
      58.47,
      61.35,
      60.94,
-     60.9
+     59.85
     ]
    },
    "tags": [
     {
-     "t": "숏 스퀴즈 주의",
-     "c": "warn",
-     "p": 8
+     "t": "추세 하락",
+     "c": "dn",
+     "p": 5
     },
     {
      "t": "ETF 주간 순유출",
@@ -2386,34 +2402,35 @@
      "p": 5
     },
     {
-     "t": "롱 쏠림 2.9",
+     "t": "숏 우세 펀딩",
+     "c": "dn",
+     "p": 4
+    },
+    {
+     "t": "롱 쏠림 3.0",
      "c": "warn",
      "p": 4
     }
    ],
-   "brief": "솔라나 ETF 주간 순유출 반면 거래량 43% 증가. 선물 HL·OKX 펀딩비 모두 음수(우세 헤징)로 과열 완화되나 LS비 2.93 강한 롱 쏠림 지속. 옵션 맥스페인 60k(현재 60.88) 근처로 중립. 숏 스퀴즈 주의."
+   "brief": "60달러 돌파 실패, 가격 추세 명확한 하락세. 선물 강한 음수펀딩(-22.29% APR) 반영 숏 우세, 롱 쏠림(3.01배)과 괴리. 맥스페인 60달러 근처로 현재가 정렬, 단기 고착 가능성."
   },
   {
    "sym": "HYPE",
    "name": "하이퍼리퀴드",
    "cg": "hyperliquid",
    "market": {
-    "price": 69.66,
-    "mcap": 16375688243.0,
+    "price": 68.83,
+    "mcap": 16178153093.0,
     "rank": 10,
-    "vol": 559957593.0,
+    "vol": 501702541.0,
     "high24": 70.91,
-    "low24": 68.65,
-    "ch24": 0.7069,
-    "ch7": 6.5694,
-    "ch30": 14.0279,
+    "low24": 68.52,
+    "ch24": -2.27352,
+    "ch7": 3.4786,
+    "ch30": 11.3781,
     "ath": 97.96,
-    "athPct": -28.89225,
+    "athPct": -29.7406,
     "spark": [
-     66.136004,
-     66.427526,
-     66.835382,
-     66.452396,
      66.099131,
      66.043033,
      66.202604,
@@ -2493,99 +2510,110 @@
      69.404971,
      68.846324,
      68.797641,
-     69.120675
+     69.120675,
+     69.943529,
+     69.909341,
+     70.006969,
+     68.862943
     ],
-    "sparkEnd": 1798233340773,
+    "sparkEnd": 1798263571981,
     "sparkStepH": 2,
-    "krw": 92806.0
+    "krw": 91766.0
    },
    "hl": {
     "funding": 1.25e-05,
     "fundingApr": 10.950000000000001,
-    "oiUsd": 1319355759.1819196,
-    "mark": 69.528,
-    "basis": -0.0035955444013691107,
-    "vol24": 191959424.20791996
+    "oiUsd": 1303473362.3036795,
+    "mark": 68.842,
+    "basis": -0.015830850988129974,
+    "vol24": 147549022.98182008
    },
    "okx": {
-    "funding": 5.83382033626e-05,
+    "funding": 2.86496265295e-05,
     "nextFunding": null,
-    "oiUsd": 100378827.8289,
-    "oiCcy": 1444278.9,
-    "lsRatio": 2.61,
-    "oiChg24": 0.2848167272953894
+    "oiUsd": 98794774.9632,
+    "oiCcy": 1435052.8,
+    "lsRatio": 2.62,
+    "oiChg24": -2.240005291221203
    },
    "options": {
     "nearest": {
      "exp": "2026-12-26",
-     "days": 0.4,
+     "days": 0.1,
      "maxPain": 69.0,
-     "callOi": 1070.0,
-     "putOi": 620.0,
+     "callOi": 1190.0,
+     "putOi": 690.0,
      "pcr": 0.58
     },
     "major": {
      "exp": "2027-01-01",
-     "days": 6.4,
+     "days": 6.1,
      "maxPain": 67.0,
      "callOi": 18110.0,
-     "putOi": 32970.0,
-     "pcr": 1.82
+     "putOi": 33660.0,
+     "pcr": 1.86
     },
-    "pcr": 1.12,
-    "underlying": 69.842,
+    "pcr": 1.14,
+    "underlying": 69.468,
     "expiries": [
      {
       "exp": "2026-12-26",
-      "days": 0.4,
+      "days": 0.1,
       "maxPain": 69.0,
-      "callOi": 1070.0,
-      "putOi": 620.0,
+      "callOi": 1190.0,
+      "putOi": 690.0,
       "pcr": 0.58
      },
      {
       "exp": "2026-12-27",
-      "days": 1.4,
+      "days": 1.1,
       "maxPain": 70.0,
-      "callOi": 20.0,
+      "callOi": 30.0,
       "putOi": 110.0,
-      "pcr": 5.5
+      "pcr": 3.67
      },
      {
       "exp": "2027-01-01",
-      "days": 6.4,
+      "days": 6.1,
       "maxPain": 67.0,
       "callOi": 18110.0,
-      "putOi": 32970.0,
-      "pcr": 1.82
+      "putOi": 33660.0,
+      "pcr": 1.86
      },
      {
       "exp": "2027-01-08",
-      "days": 13.4,
+      "days": 13.1,
       "maxPain": 74.0,
-      "callOi": 1100.0,
-      "putOi": 5620.0,
-      "pcr": 5.11
+      "callOi": 1960.0,
+      "putOi": 6620.0,
+      "pcr": 3.38
      },
      {
       "exp": "2027-01-29",
-      "days": 34.4,
+      "days": 34.1,
       "maxPain": 68.0,
-      "callOi": 22100.0,
-      "putOi": 28140.0,
-      "pcr": 1.27
+      "callOi": 22110.0,
+      "putOi": 28260.0,
+      "pcr": 1.28
      },
      {
       "exp": "2027-03-26",
-      "days": 90.4,
+      "days": 90.1,
       "maxPain": 76.0,
-      "callOi": 51980.0,
-      "putOi": 38070.0,
-      "pcr": 0.73
+      "callOi": 50920.0,
+      "putOi": 38330.0,
+      "pcr": 0.75
      }
     ]
    },
    "news": [
+    {
+     "title": "하이퍼리퀴드, 4분기 무기한선물 거래 7640억달러",
+     "src": "토큰포스트",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtU3M0ZXJ0WXFjME1PaFp2SUU4b2pPRW84eVV6T1Z0Rl9selBJeDNESGlySG9pRXFTNWJvb3QyN1hWRm96SmhzVG9uTUxZUnlRLWhwMWdhNzFPdDhfX2hHRtIBZkFVX3lxTE5QamJ3V19wUDJyMjZhOElOZkVVRDlXZlEtVUYtZWFya2ZsY1lmbDdpbzNVTGp0aDljNkNIN2JFM2dIamx0Nl8zVmwwRjhPNkJPSFJGV0EwUnNZVmFwakhBRl9LTXFPdw?oc=5",
+     "ts": "2026-12-26 10:45",
+     "lang": "ko"
+    },
     {
      "title": "엑스알피·솔라나, 알트코인 ETF 자금 유입 주도…지캐시·하이퍼리퀴드도 급부상",
      "src": "블루밍비트",
@@ -2608,62 +2636,55 @@
      "lang": "ko"
     },
     {
-     "title": "하이퍼유닛, HYPE 2786.1개로 HIP-3 코드 5개 확보",
-     "src": "토큰포스트",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ydU5tRWQwRkVRY2xRekIwYXFHQmlEZ1NXaGMzTW1QOXJYMHl6ZEh6VWZZYlRKa2dUMnp4R3FwU3BIb2hBZXB2RV9kNjVQaGNvd2JEYzlHQk5CNlJrTzc3N9IBZkFVX3lxTFBqZFAxNmFramp3ZFE4Q1p3MVVFeGNISGxQaE9zY1V3WVloLWhhUnJHdXUyRGhEQ0FLZ3FkTjB5U1RxdkEwWXMyUVFfYjF4b1M4UUdKYUpyaXRXWE1uZHR1eElCSWlSUQ?oc=5",
-     "ts": "2026-12-25 21:58",
-     "lang": "ko"
+     "title": "하이퍼리퀴드 HYPE",
+     "src": "Blockworks",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZWU8tQjd5X1lFR0d4N1pwYTk5MUVMUFFNYmdxbTlyZVN6UWZ6NTgxNTN3U20zRUh2VkhoYVNtdzJUc0JKU0lfQXJPM3FvcDJWdGYzbWNNNko1Rll3THJBcXJtTFlmekE?oc=5",
+     "ts": "2026-12-26 10:13",
+     "lang": "en",
+     "orig": "Hyperliquid HYPE",
+     "real": "https://app.blockworks.com/compare/hyperliquid-vs-solana"
     },
     {
-     "title": "하이퍼리퀴드 to 파이버스 - 하이퍼리퀴드에서 파이버스 토큰 실시간 환율",
-     "src": "Bleap",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04LWZITGJsY1lKY0xHZnZ6NHdsNlRZUm5qQTk5dWU5bzVROE43a3VGQkxZeW84b0tYYmp0X3cxX0tlcGVvQmlFdzZpalZZUmZWNHdkczd1azhjbnNMaFFPb2RB?oc=5",
-     "ts": "2026-12-26 05:34",
+     "title": "하이퍼리퀴드, 4분기 무기한선물 거래량 7,640억 달러 기록...오픈AI와 계약도 체결",
+     "src": "AMBCrypto",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ3N0bWFHcTNuU21jRTM2Ty1IOXJIOThjXzhoYWpPbmRjd1lQc3Z1dE1WYldVaW1zX0VGdVFBMVR6M3dpeXlJY0t2Um1fNExEQzB5dWpyZUpyZ1J6XzVTTVhRaGJuenczcFd3ZF9INmlnNWVneGlncXdta29ndm1fNEg2cU0taWtFeVBGc3FqNTd5ek9jQUE?oc=5",
+     "ts": "2026-12-26 10:00",
      "lang": "en",
-     "orig": "1 HYPE to PIEVERSE - Hyperliquid to Pieverse Token Live Exchange Rate",
-     "real": "https://www.bleap.finance/converter/hype-to-pieverse",
+     "orig": "Hyperliquid did $764B in Q4 perp volume – It now has an OpenAI contract",
+     "real": "https://ambcrypto.com/hyperliquid-did-764b-in-q4-perp-volume-it-now-has-an-openai-contract/",
      "ko": {
-      "sum": "암호화폐 교환 플랫폼 Bleap에서 HYPE와 Pieverse Token(PIEVERSE) 간 실시간 환율 정보 제공함. 1 HYPE는 약 16.99 PIEVERSE, 1 PIEVERSE는 약 0.058833 HYPE로 환산됨. PIEVERSE 유통량은 276,352,220개이며 바이낸스 체인 네트워크에서 운영됨. PIEVERSE 역대 최고가는 2026년 11월 22일 $5.33, 역대 최저가는 2025년 11월 14일 $0.1194로 기록됨. Bleap은 무료 거래, 비수탁형 MPC 지갑, 카드 결제 시 최대 20% 캐시백 등을 제공함.",
+      "sum": "OpenAI가 Trade.xyz 통해 Hyperliquid 거래소에 5배 레버리지 영구선물 계약 상장함. SpaceX·Anthropic에 이어 전통금융과 디파이 연결이 확대되는 추세임. Hyperliquid Q4 영구선물 거래량 $764 billion 기록, Q3 2025 $998 billion 이후 최대 규모임. 전체 시장 Q4 영구선물 거래량도 약 $2 trillion으로 Q1 이후 최고치 기록함. HYPE는 2026년 176% 넘게 상승했으나 1월 6일 예정된 $62.6 million 상당 903,740 HYPE 언스테이킹으로 공급 부담 직면함. 같은 기간 HYPE ETF는 $8 million 순유입된 반면 비트코인 ETF는 $277 million 순유출됨.",
       "quotes": []
      }
     },
     {
-     "title": "하이퍼리퀴드, 2026년 암호화폐 하이프-펀디...",
-     "src": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55dVBmLW4xUGhvQmFNSDF2LUp2cmZfbGxPa0h0V0RXcE1nVk9ITmZ0YlhNSkRYMFhkMlpOZEM2Yjg0TUZHNmtHUTR6RlQ0Qk94WGVTbFJaNlNoanZ2X0JiWUx3WVlFWVlJc3Rfc2Ixaw?oc=5",
-     "ts": "2026-12-26 04:21",
+     "title": "헤데라 10만 개, 하이퍼리퀴드 70개, 수이 8,000개가 10만 달러 가치를 가질 수 있을까?",
+     "src": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFFlV2tVZFVfYVU0Q2pNMUtnYzFUaVl6QXlHT2pyS0dDMVNsNUlBN29wSDdvMzZHa0ZTSkdZc0ZKN0F6N1ZLVWMxRERIQS1QdmpYaFJ4bTRvcjNmdVVaQzRrME5aTmQtODdnNUI2dVA4NmJTcWFLUWRyNlFMQkpzclN6VzFEalBxd1N0Q0ZiajRfNlpHZTVPeTlYekdlT2xSalFfb3lYTFUtRG5pUldrb2diel9wQkp6eURlM3JqTDZUaGIz?oc=5",
+     "ts": "2026-12-26 06:15",
      "lang": "en",
-     "orig": "Hyperliquid topped a 2026 crypto hype-and-fundi...",
-     "real": "https://pluang.com/en/news-feed/proyek-kripto-paling-hype-2026"
-    },
-    {
-     "title": "하이퍼리퀴드 to 모르포 - 하이퍼리퀴드에서 모르포 실시간 환율",
-     "src": "Bleap",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55MWYtMUktd2pPYXNoSGVBa1VPNHgtUWNoaWNfUG5XM2Z4STVhTnFKOHZ2c2wySDZ2c2xPMk1fcGNIcFByR1loN1hWbi1zalQza0Jmb20zZDJlRzl4X3Nn?oc=5",
-     "ts": "2026-12-26 03:42",
-     "lang": "en",
-     "orig": "1 HYPE to MORPHO - Hyperliquid to Morpho Live Exchange Rate",
-     "real": "https://www.bleap.finance/converter/hype-to-morpho",
+     "orig": "Could 100,000 Hedera, 70 Hyperliquid or 8,000 Sui Ever Be Worth $100,000?",
+     "real": "https://247wallst.com/investing/cryptocurrency/2026/12/25/could-100000-hedera-70-hyperliquid-or-8000-sui-ever-be-worth-100000/",
      "ko": {
-      "sum": "암호화폐 교환 플랫폼 Bleap에서 HYPE와 Morpho(MORPHO) 간 실시간 환율 정보 제공함. 1 HYPE는 약 44.38 MORPHO, 1 MORPHO는 약 0.02253 HYPE로 환산됨. Morpho는 이더리움 네트워크 기반의 탈중앙화 대출·차입 플랫폼으로 유통량은 710,268,715 MORPHO임. MORPHO 역대 최고가는 2025년 1월 17일 $4.17, 역대 최저가는 2024년 11월 24일 $0.7132로 기록됨. Bleap은 무료 거래, 비수탁형 MPC 지갑, 카드 결제 캐시백 등의 서비스를 제공함.",
+      "sum": "10만 Hedera(HBAR), 70 Hyperliquid(HYPE), 8천 Sui(SUI) 보유액이 각각 약 $5,000 수준으로 평가됨. HBAR $0.047, HYPE $69, SUI $0.59에 거래되며 2026년 HYPE는 170.9% 상승한 반면 HBAR는 55.5%, SUI는 58.2% 하락함. 각 코인이 $100,000 가치가 되려면 약 21배 상승 필요, HBAR $1.00, HYPE $1,429, SUI $12.50에 도달해야 함. 공급량 증가가 목표 시가총액을 더 키워, HYPE 스트레스 공급 10억개 가정 시 필요한 시가총액이 $1.43 trillion에 달함. 강세 시나리오를 적용해도 세 보유액 모두 $100,000에 미치지 못하며, Hyperliquid는 $100 billion 시가총액에서도 70개가 $14,000에 그침.",
       "quotes": []
      }
     },
     {
-     "title": "하이퍼리퀴드 가격: 5개 HIP-3 심볼이 민간 무기한 선물 시장 진출",
-     "src": "AD HOC NEWS",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTDlnbmlGTnhUQnRBVk9IZGxIbUtEZjhQNFZYX0lFMEo5ZVBrU0l6U05HX0ltR2s1OGlkSHhVMTBpd25yUHJKalpYLTdVblpqeXByeUlKdVIwTXJHOXRmNEVsT3FNR253T1YwQlA5NjUtNkRPd21JTWxOQVR6dHBIaDNHbGZMR1VxQ0pJYWJOOEx3SWdmcEJYYjNWRUtDamVnTUdXLWNERE9nMGYwUXNrZFB4NUVuZ3NGZkVGWTk3a2JLdXczZlRNT0N0elZKenE4NmZxYw?oc=5",
-     "ts": "2026-12-26 02:41",
+     "title": "100만 MemeCore를 HYPE로 - 하이퍼리퀴드 실시간 환율",
+     "src": "Bleap",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FaU4wYlVxX3h4R1h6OGM4T1Q1ZXZXZ3ZuMzdOZ2ctOF9mWE1IVlRGSGlHRUpja2c1Q1I1YVdkMl9NeGxsV1NkOF80cUIxN0FtOU0xVVpUdkM?oc=5",
+     "ts": "2026-12-26 05:40",
      "lang": "en",
-     "orig": "Hyperliquid price: Five HIP-3 symbols enter private-company perpetual markets",
-     "real": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hyperliquid-price-five-hip-3-symbols-enter-private-company-perpetual-markets/70701326",
+     "orig": "1 M to HYPE - MemeCore to Hyperliquid Live Exchange Rate",
+     "real": "https://www.bleap.finance/converter/m-to-hype",
      "ko": {
-      "sum": "2026년 12월 25일 Hyperliquid에 비상장 기업 관련 신규 심볼 5종(STRIPE, POLY, RAMP, KRAKEN, KALSHI)이 HIP-3 무기한 선물 시장에 진입함. 각 심볼 구매에 557.22 HYPE씩 총 2,786.1 HYPE가 소요됐으며 전체 구매 가치는 약 USD 194,800(심볼당 약 USD 39,000)에 달함. 해당 거래는 3분여 만에 완료됐으며, 비상장 기업의 기업가치(단위: 10억 달러)를 기준으로 롱·숏 포지션을 취할 수 있는 구조임. 이전에도 OpenAI, Anduril 등 비상장 기업 관련 시장이 Hyperliquid에 개설된 바 있음. 2026년 12월 25일 17:37:27 UTC 기준 Hyperliquid 가격은 USD 68.86로 전일 대비 -2.12% 하락했으며 시가총액은 USD 23,367,139,693임.",
+      "sum": "MemeCore(M)와 Hyperliquid(HYPE) 간 실시간 환율 정보를 제공하는 페이지로 1 M은 약 0.0071222 HYPE에 해당함. Hyperliquid 현재 가격은 $68.76이며 유통 공급량은 235,053,917 HYPE임. Hyperliquid 역대 최고가는 $97.96(2026년 9월 23일), 역대 최저가는 $3.81(2024년 11월 29일)로 기록됨. HyperEVM 네트워크 기반으로 운영되며 Bleap 같은 플랫폼에서 수수료 없이 2000개 이상 토큰과 교환 가능함.",
       "quotes": []
      }
     }
    ],
-   "cbPrem": 0.01435566539067512,
+   "cbPrem": 0.007492873553416324,
    "etf": {
     "days": [
      {
@@ -2726,7 +2747,7 @@
     "sum5": 10.7,
     "sum7": 15.3,
     "streak": 0,
-    "fetched": "2026-12-26 06:15",
+    "fetched": "2026-12-26 14:39",
     "stale": false,
     "src": "Farside Investors"
    },
@@ -2913,7 +2934,7 @@
      66.441,
      69.01,
      68.811,
-     69.501
+     68.821
     ]
    },
    "tags": [
@@ -2928,29 +2949,25 @@
      "p": 4
     }
    ],
-   "brief": "하이퍼리퀴드 알트코인 ETF 순유입 주도. 선물 펀딩비 양수(1.25%HL, 0.0058%OKX)로 약한 롱 과열. LS비 2.61 고도의 롱 쏠림. 옵션 2027-01-01 맥스페인 67(현재 69.84) 하단 거리로 헤징 약함."
+   "brief": "4분기 무기한선물 거래량 764조 위안(대형 고래 활동 활발), ETF 주간 순유입으로 인기 선호. 고펀딩(+10.95% APR) 지속, 롱 쏠림(2.62배). 주요 옵션 맥스페인 67달러 대비 현재가 +3.7% 오버슈팅, 조정 위험."
   },
   {
    "sym": "LINK",
    "name": "체인링크",
    "cg": "chainlink",
    "market": {
-    "price": 7.83,
-    "mcap": 6096031621.0,
+    "price": 7.79,
+    "mcap": 6063124700.0,
     "rank": 16,
-    "vol": 139474883.0,
+    "vol": 140619576.0,
     "high24": 8.07,
-    "low24": 7.79,
-    "ch24": 0.18182,
-    "ch7": 0.8812,
-    "ch30": -13.7872,
+    "low24": 7.76,
+    "ch24": -2.0132,
+    "ch7": -2.3953,
+    "ch30": -15.0709,
     "ath": 52.7,
-    "athPct": -85.13274,
+    "athPct": -85.21299,
     "spark": [
-     7.823468,
-     7.832071,
-     8.042815,
-     7.995118,
      8.011582,
      7.969847,
      7.998606,
@@ -3030,105 +3047,104 @@
      7.912268,
      7.844862,
      7.800322,
-     7.839448
+     7.839448,
+     7.899005,
+     7.945553,
+     7.94586,
+     7.834207
     ],
-    "sparkEnd": 1798233340773,
+    "sparkEnd": 1798263571981,
     "sparkStepH": 2,
-    "krw": 10444.76
+    "krw": 10387.0
    },
    "hl": {
     "funding": 1.25e-05,
     "fundingApr": 10.950000000000001,
-    "oiUsd": 26550017.51012,
-    "mark": 7.8377,
-    "basis": -0.022960648000514006,
-    "vol24": 3466148.1032700003
+    "oiUsd": 26585897.718,
+    "mark": 7.789,
+    "basis": -0.05132811497498002,
+    "vol24": 3703046.51098
    },
    "okx": {
-    "funding": -1.08118150085e-05,
+    "funding": 0.0001,
     "nextFunding": null,
-    "oiUsd": 16325920.696800003,
-    "oiCcy": 2084514.9000000004,
+    "oiUsd": 16068848.796600001,
+    "oiCcy": 2063813.1,
     "lsRatio": 2.14,
-    "oiChg24": -0.31099383469438413
+    "oiChg24": -3.541987597800067
    },
    "options": null,
    "news": [
     {
      "title": "체인링크(LINK), 바이낸스 선물 롱 계정 63.7%",
      "src": "토큰포스트",
-     "url": "https://www.tokenpost.kr/news/cryptocurrency/460401",
-     "ts": "2026-12-25 09:58",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RRDZsVGZ5dTZVZnM4eW13VndPWkNRNVU3bVpqaVIxWWVQT2s3QWNWRk1UWEh1MzFzMzhEQTFHZUt1ZmZQNVFSRWlOLWtYNXl1aWxabmhQQWJwUm5sbFI2MtIBZkFVX3lxTFBZTmhDNGRaN1BaQzVmemFLOUZERnVQSHRtU1dUOGxiWVVqdUtvcjV1SEY3Y3JHTVVwVHVWNDVaR0FJMW1UMmFtdWZicGdfQ2xmNkZpTEoyNV9SVGlqTHU5N0dUT3B5Zw?oc=5",
+     "ts": "2026-12-25 22:58",
      "lang": "ko"
     },
     {
-     "title": "체인링크, 주요 증권의 토큰화 지원",
-     "src": "Coinfomania",
-     "url": "https://coinfomania.com/ko/chainlink-facilitates-tokenization-of-securities-for-leading-ko/",
-     "ts": "2026-12-24 20:19",
+     "title": "Chainlink, Stochastic RSI 과매수 지속으로 하방 조정 위험: 주간 분석",
+     "src": "Traders Union",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPendYaWVOa0lXVENMZzdsQldpdVFVdzhSSHJVVm5vOUxsRVlHeTRHUnFLQ1pPQ043VzF0MUlOWjcwM1YwUTRYQUF0UXRaYWJmeEpNcEF5ZlRIT3VpOUJFQVM2LVlYMU5TbUJWcVA0dlJybTMyVnRzWGhxLWtmb3NYcFNQQXd4YUZVX2NTZ2pCRzFwekowR3Eta2lNY2ZJX2hoVm04T2ZSYw?oc=5",
+     "ts": "2026-12-25 20:59",
+     "lang": "ko"
+    },
+    {
+     "title": "Chainlink 연간 복기: 160억 달러 규모 자산 유입, 오라클에서 월스트리트 금융 인프라로",
+     "src": "深潮TechFlow",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zRjA5anhvdE8yMEIwc2FiTlN3aXMwN25vRUV3TVUzZ1JDRVFVNU9zU1F1UF8yeDdhblRPOGIyUFJoZUZaN0RDN0pCRWVzQ0pZRkN0ZEw5V1lSeEVvUDI0dnlLbzltTXJHWEFYaXU0aEVyS1p0eEpnMw?oc=5",
+     "ts": "2026-12-24 19:05",
      "lang": "ko"
     },
     {
      "title": "체인링크, 롱 계정 63.7%에도 선물 체결은 매도 우위",
      "src": "토큰포스트",
-     "url": "https://www.tokenpost.kr/news/cryptocurrency/460111",
-     "ts": "2026-12-24 18:01",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Jb3lKZk5UMU1sc1FpVVMwZEIxaTNjSld5UTY5d3NyVF9pUHlxTklpeVlFczJIM1dPQmtOdnUyeEJQMXdPMlViMnpOR3R2UzBsbTROcGc1X3BVaGpqR1JzbNIBZkFVX3lxTE9xa2NveUZPWEVsdTJvZnZiRTdKeHo5VDc2SnRYTDQ1U3BCX1BFYkhDcXBkNWtHd3B2VUpDUDdFbjNGMGE4dENlY2dnVWxNcXc0RHVpQWtCTjc4MVB3bks0Z0Zud3pSZw?oc=5",
+     "ts": "2026-12-24 17:02",
      "lang": "ko"
     },
     {
-     "title": "예측: 체인링크가 $100에, 솔라나가 $1,000에 도달하려면 무엇이 필요할까?",
+     "title": "체인링크 가격, 12월 25일 오후 10시(ET) 예측 및 확률 - 체인링크",
+     "src": "OG Prediction Markets",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1WWm1xNmxVVEpOc0hYYVRyUnp3dzM2Q1NZSjVtd1I0TnFVMm9PMG9tTmRzRGMxVU9VNVZnbVRCdnJEajhyelpBYmpOZDFHTWRLN1ZhSG1jVldUOTVBeWVzWmhmVmV3aVpvUEx5cldCdVpQSEtuUzVTNA?oc=5",
+     "ts": "2026-12-26 12:30",
+     "lang": "en",
+     "orig": "Chainlink price on 25 Dec at 10:00 pm ET Prediction & Odds - Chainlink",
+     "real": "https://og.com/markets/chainlink-price-on-25-dec-at-1000-pm-et-pp7yqv"
+    },
+    {
+     "title": "체인링크 가격, 12월 25일 오전 10시 45분(ET) 예측 및 확률 - 체인링크",
+     "src": "OG Prediction Markets",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pNmZrdXlOdjVYRXk1bzFpbDJFYU1KYXBHdFVYLVgxNExmaVpXajd0Z3h1OHpCZFFGOS1ERW9KWVdsYUhNdkh4TXRWWnd3Wk5wTHR2dWhCd0JCSXZXVWJ4TGtieFdZTzlPZ0REeDU5MU11ZUNRZzJibw?oc=5",
+     "ts": "2026-12-26 10:34",
+     "lang": "en",
+     "orig": "Chainlink price on 25 Dec at 10:45 am ET Prediction & Odds - Chainlink",
+     "real": "https://og.com/markets/chainlink-price-on-25-dec-at-1045-am-et-f43g4v"
+    },
+    {
+     "title": "체인링크 가격, 12월 25일 오후 6시(ET) 예측 및 확률 - 체인링크",
+     "src": "OG Prediction Markets",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Hbk43RV9TUHN3VnYzUGVOX3VxLTd3Tzl4UTR0dlMxRjhwdFJlRFhuN1lYVDN3VGN5UUY0U2RwRnpCSm5ORllNSXhKWHEyZkxaTUcwMkpXcmNyVHM3T3l5bHZXTVFFSEgzN1g2YUthbFh1LXdFZzZz?oc=5",
+     "ts": "2026-12-26 09:36",
+     "lang": "en",
+     "orig": "Chainlink price on 25 Dec at 6:00 pm ET Prediction & Odds - Chainlink",
+     "real": "https://og.com/markets/chainlink-price-on-25-dec-at-600-pm-et-ly7pcx"
+    },
+    {
+     "title": "전망: 체인링크·스텔라에 5,000달러 투자하면 2027년 말 얼마가 될까?",
      "src": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaHBzOHlLVzM4eEtYcmJ2X3l0dWpTLURpM0VtMkxRdXR3d01zTjg0T3hQTFM4dnFOSWZhZVg1RkFZXzNXMjVHdTZHWGQ4SXg2ZzJmSVNLTUZkdmVSYTNteEN6VWhaelhJWFVCQXpjSWpaNW9POWVRckxFYlZqYTdsU1dDM1hJaVhzb3R4UEVSNzZ5SlR1cUxKUTZxeHNHSWJ5MTdkbjhzaHhIMzRKSVhjQ0Zja3VtVmxoZHNVRElsaDFRQUZQcXJZWTR3?oc=5",
-     "ts": "2026-12-26 05:49",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcTJNbWFVelNkU2NwRDlUYWtvSFVfTUxQbnFEVGwybVFXU3dRYUp4YnJ0NFdKSTVlNWZFNlFNZ0dQYmhMRHRfQ0d4RFVvcXhrZjd5VTVtd28tbWpNc1ZpOGp3QmhUR3FGVmo1S0hfU2NWdlhPR1l0REhQdFBEaG9IOExabDFmNjZBc2RpNXlPQWp2WXRjTmhWZnNsV2pqX0wzTC1qUXZlUHhWV1c1MFRrWWxVeUs4aVNaUUpTM0xUemJIUDg1dGlCOTRPb3J2cXBNR1pv?oc=5",
+     "ts": "2026-12-26 06:41",
      "lang": "en",
-     "orig": "Prediction: What Would It Take for Chainlink to Reach $100 or Solana $1,000?",
-     "real": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-what-would-it-take-for-chainlink-to-reach-100-or-solana-1000/",
+     "orig": "Prediction: What Could $5,000 in Chainlink or Stellar Be Worth by the End of 2027?",
+     "real": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-what-could-5000-in-chainlink-or-stellar-be-worth-by-the-end-of-2027/",
      "ko": {
-      "sum": "체인링크(LINK) $7.86, 솔라나(SOL) $61 거래, 연초 대비 각각 35.6%·50.7% 하락.",
-      "quotes": []
-     }
-    },
-    {
-     "title": "체인링크 가격: DTCC 토큰화 증권 거래 본격 시작",
-     "src": "AD HOC NEWS",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZGxRWWlzR3hCWTdxOXV2MkhVZEd2TEdfMGNBR3NHbkdNZW5VQ1dCNkRFQ3l5SEFucHZ4am42eTRacGk5Sll4a2JDTmc4X1ZNUWxvZnRPQ1pYVmszX1VCNS11Y25iQXpwcVppQVFvOFlXc21NU0dvbU5CYjJGd0F4Y2s4TGMxbklFOFIyV05LNlNtYmExRy1qbjNXb0o1OTAycmNabnFNR1dWZUxNX2NYeTY3YUVDYXFkdGNTejltTWJKWTNaS3c?oc=5",
-     "ts": "2026-12-26 02:41",
-     "lang": "en",
-     "orig": "Chainlink price: DTCC tokenized securities trades enter production",
-     "real": "https://www.ad-hoc-news.de/boerse/news/marktberichte/chainlink-price-dtcc-tokenized-securities-trades-enter-production/70701327",
-     "ko": {
-      "sum": "2026년 12월 24일 DTCC가 Chainlink 기술 지원 하에 토큰화된 미국 증권의 첫 실거래(production trade)를 처리함. 30개 이상의 주요 금융기관이 참여했으며, JPMorgan은 CME Group과의 마진 요건 충족을 위해 토큰화 주식을 담보로 제공함. DTCC는 Chainlink Runtime Environment를 자사 Collateral AppChain에 통합해 금융시장과 블록체인 간 담보관리를 지원할 계획임. Chainlink은 SWIFT 블록체인 원장과의 연동, 50개 이상 은행이 참여하는 국경간 실시간 결제 프로젝트 Pangea, 600개 이상 은행 대상 국경간 결제 지원 등 기관용 인프라 사업을 확장 중임. 2026년 12월 25일 17:39:03 UTC 기준 Chainlink 가격은 USD 7.81, 시가총액은 USD 6.07 billion임.",
-      "quotes": []
-     }
-    },
-    {
-     "title": "체인링크 to QNT - 체인링크에서 쿠안트 실시간 환율",
-     "src": "Bleap",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NWWlTUklLUXdiMTJZc2VTS0ZBNmpSQnZnUUxTTmxZVmJ6d1J1eW5oSm10T1Z1LWhSSXJFOHgzQXVEeTBsNVk3aTlacF9JV3VPQkswQ2NIb2RVcVE?oc=5",
-     "ts": "2026-12-25 21:26",
-     "lang": "en",
-     "orig": "1 LINK to QNT - Chainlink to Quant Live Exchange Rate",
-     "real": "https://www.bleap.finance/converter/link-to-qnt",
-     "ko": {
-      "sum": "LINK(Chainlink)와 QNT(Quant) 간 실시간 환율 정보 제공함. 1 LINK는 약 0.065791 QNT, 1 QNT는 약 15.19 LINK로 환산됨. Bleap 플랫폼의 무수수료 스왑, 비수탁형 MPC 지갑, 카드 캐시백(최대 20%) 서비스 소개함. QNT의 역대 최고가는 2021년 9월 11일 $427.42, 최저가는 2018년 8월 22일 $0.2158로 기록됨. QNT 유통량은 14,556,178 QNT이며 이더리움 네트워크 기반 자산임.",
-      "quotes": []
-     }
-    },
-    {
-     "title": "체인링크 가격: 휴무 일정이 Data Streams 및 Data Feeds 시장 상태 결정",
-     "src": "AD HOC NEWS",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS1lYY2VDNkRLREZnNURoUU1HSFVnT3ZmcGZMcmFFd1pGUXJPLVRqYVVVTmRWYUpkbjFLU0FZOERpS1BJNG54WXhmMlBrdktXUlI3akNwUmdZLV91SFNqclJDQ09GT19TbTVZSVVRZ0p0dGlMUmxqTXdOZVVMbzNDZDRuNzJZbmhPZ3drOWgxUE9pUHp0eUFYR19JQU9xY3BoS0toeFdJbnQwa21uUDU0WE5RWGdsZVZpeElKem5yUVVzWWg4U1RyZ3ZEYnBtSG5zTkExZVI2dU4?oc=5",
-     "ts": "2026-12-25 21:05",
-     "lang": "en",
-     "orig": "Chainlink price: Holiday schedule sets Data Streams and Data Feeds market status",
-     "real": "https://www.ad-hoc-news.de/boerse/news/marktberichte/chainlink-price-holiday-schedule-sets-data-streams-and-data-feeds-market-status/70701178",
-     "ko": {
-      "sum": "Chainlink Documentation, 2026년 12월 21일 연말연시 Data Streams·Data Feeds 시장 상태 가이드라인 발표함(12월 24일~1월 4일 적용). 미국 주식·지수(US500·US100·US30)는 12월 24일 조기 마감, 25일 휴장, 27일 재개장 예정임. 금·은·원유·천연가스·외환도 별도 연말연시 일정 적용되며, 일본·한국·홍콩·대만 증시는 각기 다른 지역별 일정 따름(홍콩 반일 거래, 한국 1월 4일 1시간 지연 개장 등). LINK 가격은 2026년 12월 25일 12:05:09 UTC 기준 $8.01, 일중 변동폭 $7.90~$8.07, 시가총액 $6.23 billion 기록함.",
+      "sum": "Chainlink(LINK)는 $7.87, Stellar(XLM)는 $0.1185에 거래되며 연초 대비 각각 35.5%, 41.1% 하락함. Chainlink는 $30 trillion 규모 뉴욕증권거래소 시장데이터를 70개 블록체인에 통합했고, Stellar는 3분기 네트워크 거래량이 71% 증가함. $5,000 투자 시 2027년 말 기본 시나리오에서 LINK는 약 $11,622, XLM은 약 $10,549로 성장 가능하나, 유통량 증가(LINK 900 million, XLM 42 billion 가정)를 반영하면 각각 $10,589, $9,544로 낮아짐. Chainlink Reserve의 LINK 매입 속도가 분기당 1천만~2천100만개 신규 발행을 따라잡지 못하고 있으며, 12월 21일 기준 LINK 현물 ETF 순자산은 약 $130.6 million으로 약 $741,000 순유출됨. DTCC는 2027년 상반기까지 Stellar에 토큰화 자산 도입을 계획 중이나, 두 코인 모두 투자금이 2배로 불어날 가능성은 낮은 것으로 평가됨.",
       "quotes": []
      }
     }
    ],
-   "cbPrem": -0.05857517008761581,
+   "cbPrem": -0.05816437649663886,
    "etf": null,
    "daily": {
     "t": [
@@ -3313,7 +3329,7 @@
      7.621,
      8.03,
      7.842,
-     7.832
+     7.786
     ]
    },
    "tags": [
@@ -3328,29 +3344,25 @@
      "p": 4
     }
    ],
-   "brief": "체인링크 토큰화 증권 거래 본격화 뉴스. 선물 HL 펀딩비 양수(1.25%)·OKX 음수로 혼합. LS비 2.14 롱 쏠림 중. 선물 미국 매도 우위 대비 롱 계정 63.7% 불일치. 옵션 데이터 없음."
+   "brief": "롱 계정 과다(63.7%)에도 선물 체결 매도 우위, 시장 신호 불일치. 옵션 데이터 없음. 고펀딩(+10.95% APR) 대비 롱 쏠림(2.14배), 조정 압력 높음."
   },
   {
    "sym": "ONDO",
    "name": "온도파이낸스",
    "cg": "ondo-finance",
    "market": {
-    "price": 0.158487,
-    "mcap": 771726901.0,
-    "rank": 71,
-    "vol": 60269506.0,
-    "high24": 0.165225,
-    "low24": 0.156351,
-    "ch24": -1.97835,
-    "ch7": -26.7284,
-    "ch30": -43.9219,
+    "price": 0.155128,
+    "mcap": 755367703.0,
+    "rank": 73,
+    "vol": 58259096.0,
+    "high24": 0.164965,
+    "low24": 0.15445,
+    "ch24": -5.91746,
+    "ch7": -30.3135,
+    "ch30": -45.8441,
     "ath": 2.14,
-    "athPct": -92.59459,
+    "athPct": -92.75158,
     "spark": [
-     0.21823,
-     0.217059,
-     0.224175,
-     0.223099,
      0.223613,
      0.225006,
      0.223834,
@@ -3430,53 +3442,64 @@
      0.160241,
      0.157712,
      0.157231,
-     0.157062
+     0.157062,
+     0.159155,
+     0.159565,
+     0.159434,
+     0.15658
     ],
-    "sparkEnd": 1798233340773,
+    "sparkEnd": 1798263571981,
     "sparkStepH": 2,
-    "krw": 211.21
+    "krw": 206.82
    },
    "hl": {
-    "funding": -6.72328e-05,
-    "fundingApr": -58.8959328,
-    "oiUsd": 10661537.383807998,
-    "mark": 0.158068,
-    "basis": -0.14655716993051682,
-    "vol24": 3023326.2585200006
+    "funding": -4.18667e-05,
+    "fundingApr": -36.6752292,
+    "oiUsd": 10426029.701119998,
+    "mark": 0.15488,
+    "basis": -0.10964205095130852,
+    "vol24": 2788688.126489999
    },
    "okx": {
-    "funding": -0.0002489829487779,
+    "funding": -0.0001327688907171,
     "nextFunding": null,
-    "oiUsd": 7684483.26,
-    "oiCcy": 48635970.0,
+    "oiUsd": 7489357.128,
+    "oiCcy": 48380860.0,
     "lsRatio": 1.07,
-    "oiChg24": -2.2814118228013824
+    "oiChg24": -3.544893244149616
    },
    "options": null,
    "news": [
     {
-     "title": "온도 파이낸스, 미즈호 계열 운용사와 일본 ETF 토큰화 검토",
-     "src": "디지털투데이",
-     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725465",
-     "ts": "2026-12-24 22:13",
+     "title": "온도파이낸스, 운용자산 669조원 미즈호 계열사와 일본 ETF 토큰화 추진",
+     "src": "블루밍비트",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QQUt0dWxNTWJQcFJZYlp6TWxyUTFYUWh1QnFxemhyUS1PMm51WnczdDc3eFFmbXZaWmZXYjJvdjg2QWRLdEJrRE16VDYtY19s?oc=5",
+     "ts": "2026-12-25 05:23",
      "lang": "ko"
     },
     {
-     "title": "온도파이낸스, 운용자산 669조원 미즈호 계열사와 일본 ETF 토큰화 추진",
-     "src": "블루밍비트",
-     "url": "https://bloomingbit.io/feed/news/127319",
-     "ts": "2026-12-24 13:23",
+     "title": "온도 파이낸스, 미즈호 계열 운용사와 일본 ETF 토큰화 검토",
+     "src": "디지털투데이",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tNVIwTVJtdXozOFljMWVCcElKOVU2Mm9yV1ZiS2dHTEd5bkpncVR6aGotWlViaHZ5a0tYdUpuUllZdThKdjZwdkRObGYtRGgyRGs0UVVsb01TWEdvUG9RTl9mc0ljb0VXNkV6c2RTZHg5MHc?oc=5",
+     "ts": "2026-12-24 21:13",
+     "lang": "ko"
+    },
+    {
+     "title": "온도파이낸스 223원…시카고옵션거래소 운영사와 토큰화 협력",
+     "src": "잡포스트",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zSTBTNDRyY1o5WGNxVXcyMXgwSlV6VVlfeEtaMHBnNmpiWmlBS3ExNkc0LUZkVHNvOF9iVXljaUs4cnhQTWw1TjFtUmFSUVdpaGU4UW9na29OUkRpbzUyaWFNcmE3cnNkZnJkNGRR0gFyQVVfeXFMUEtHQWxGX1drWHo0dWwzRlR0cDA4ajZfTW9MZ0NVU3BvWVk4bDVVaFJqbFlVSUg1Qm1wN2ZWc0NzWHMwOGgyVG1fWU56eVVRZUhoUmltOXhhc21NVzc1MEZ6aU5IdVBLMnFaMWVkVUlvMjhB?oc=5",
+     "ts": "2026-12-24 13:35",
      "lang": "ko"
     },
     {
      "title": "‘경영권 소송’ 온도 파이낸스, 법적 다툼 새 국면",
      "src": "경향게임스",
-     "url": "https://www.khgames.co.kr/news/articleView.html?idxno=311666",
-     "ts": "2026-12-24 10:29",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LSkQyWDl0SUdnZlhwZnJ6ZXVzTzBrM1JRU3dlbG1vQS1EV3RzeUl4NTAxMzBGXzBObUMzTW4zRF93cWloSnZFalRrVWY0WXJfSkFkVGx6eFdJYWhhWjRmSWEtRGs5SHYzVktjUw?oc=5",
+     "ts": "2026-12-24 02:46",
      "lang": "ko"
     },
     {
-     "title": "하이퍼리퀴드, 온도파이낸스, 지캐시: 2026년 어떤 암호화폐 서사가 수익을 올렸을까?",
+     "title": "HYPE, 온도파이낸스, 지캐시...2026년 통했던 크립토 내러티브는?",
      "src": "CoinMarketCap",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY081SU5YSzN0bHZGcGZjUmNjamdwTnZmTEZINzVvbzNHZXRjbmMzT0VlYy1CSHhiVTlDRzU1VlMzRFFKd0xBQ3dGdkxwRkJEVi1rOTFiaEVzUGN0cEU5SFFFb2VrOE5tTlR1Tjgxb0ZheGREdjd6cXN5a0g2aGxDbHFYak9NYlk?oc=5",
      "ts": "2026-12-25 22:00",
@@ -3489,7 +3512,7 @@
      }
     },
     {
-     "title": "온도파이낸스를 누가 운영할까? 델라웨어 법원이 판결했고, ONDO 16% 하락",
+     "title": "온도파이낸스는 누가 운영하나? 델라웨어 법원 판단에 ONDO 16% 급락",
      "src": "BeInCrypto",
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhWEREb2Y4NUJfZVpJVF9TRE9oYzJHb1VyYXZIZDExeEFxa1c5RjhWY1hFd3RWWFpMa3hNQlEzemJHQUdHMWE4OHZudFd5SDJ4NVBEblVwcy1mVzdacDYzcy10T05HZ20xRjhXbW5B?oc=5",
      "ts": "2026-12-25 20:19",
@@ -3498,7 +3521,7 @@
      "real": "https://beincrypto.com/ondo-founder-mother-wins-court-ruling/"
     },
     {
-     "title": "온도파이낸스, $554B 자산 운용사와 손잡고 토큰화 ETF 추진",
+     "title": "온도파이낸스, 5,540억 달러 자산운용사와 토큰화 ETF 협력",
      "src": "CoinCodex",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUkdiY3VKTXJIeHRXX29wRU9RZldPaFg1MEhTTUNaTkh0ZEhDSmEzMUE0bGUzZFZ0QkZnY3VtNVVYbGozd2Z1WVluYlM2TTBlTkRjZGhzTklhV3pFR3loVmd0TEd4OW9aSnJrS0RwRUhpQXYyTllGUzJJZmxZR1g5VXZ5dEpsQWVKcVZoTG9ETEFmNWViMG9FMU1TZ2JybVRKMkFKSzNfTi14SEFJ?oc=5",
      "ts": "2026-12-25 19:31",
@@ -3513,20 +3536,20 @@
      }
     },
     {
-     "title": "온도파이낸스 & $554B 자산운용사, 토큰화 일본 ETF 탐색",
-     "src": "Phemex",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZlJZYU5mSDY4T0RuRHI3WVNhaUFlVVhZbERJNk41bFltMmtXaUZsVkFLZ21zaFd0bHNoLW9GYnZZSF81TTFBUDBRSmVTOFQxNnhTREthRk5WN1pCSS04YXROc1Z4bUZCMHdZNDA1WUd4SnZ4aThkLWI5Tjk1MUJiMjE3OEtsd0pm?oc=5",
-     "ts": "2026-12-25 18:31",
+     "title": "온도파이낸스(ONDO) 가격 전망: 토큰화 모멘텀 속 0.16달러 부근서 약세 흐름",
+     "src": "Blockchain News",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTkh0LWFGSXhuOHZ6MzVCOVlmdk5pbUVRaWZUNVM2WGZmdllyQUhnVF91SUp6WnViaDVwTEdKNE1fMVB1NUxLTDVhRUZHNC1zd25LSl9tT0JZWHI1RWQ5MmNrLW5TUVEyQ29VS3hMWjNlX1hac0xIdnlCTEc5elQwR1V6cFJJN0dSQUtqNWNta19iS2tlajBpbklIQmVDaktN?oc=5",
+     "ts": "2026-12-25 16:55",
      "lang": "en",
-     "orig": "Ondo & $554B Asset Management One Explore Tokenized Japanese ETFs",
-     "real": "https://phemex.com/blogs/ondo-asset-management-one-mizuho-japan-tokenized-etf-mou",
+     "orig": "Ondo Finance (ONDO) Price Prediction: Tokenization catalyst meets a weak tape near $0.16",
+     "real": "https://blockchain.news/news/20261225-price-prediction-ondo-tokenization-catalyst-meets-a-weak-tape",
      "ko": {
-      "sum": "Ondo Finance가 12월23일 아시아 최대급 자산운용사 Asset Management One(운용자산 약 ¥79조/약 $554B, 미즈호·다이이치생명 공동소유)과 MoU를 체결함. 일본·미국 외 적격 투자자를 대상으로 일본 ETF 및 투자상품의 퍼블릭 블록체인 온체인화를 공동 모색하기로 합의했으나 구체적 출시일은 없음. 이는 실제 상품 출시가 아닌 제도권 이정표 수준이며, 2027년 1월18일 예정된 ONDO 토큰 19억4000만개 클리프 언락에는 영향을 주지 않음. 법적 발행구조, 배당·상환 메커니즘, KYC/AML 전송제한, 국가간 규제정합 등 4가지 인프라 과제가 실제 토큰화 전 해결돼야 함. 앞서 한국 한화와의 유사한 탐색적 제휴에 이어, 미국 국채·달러 MMF를 넘어 엔화 연계 주식 익스포저로 RWA 스택 확장 가능성이 제시됨. MoU는 워킹그룹·타당성 로드맵 구성 단계일 뿐 출시 일정이나 자본 투입을 보장하지 않으며, 일본·미국 거주자는 현 단계에서 접근이 불가함.",
+      "sum": "ONDO 가격은 $0.16 부근에서 24시간 1.08% 하락, 거래범위 $0.17~$0.16, 바이낸스 현물 거래량 $7,227,113을 기록함. 12월9일 Ondo Finance가 Cboe Global Markets와 토큰화 주식·ETF·파생상품을 탐색하는 협력을 발표한 것이 주요 촉매였으나 아직 가격에 지속적으로 반영되지는 않음. 기술적으로는 7·20·50·200일 이동평균($0.17/$0.20/$0.26/$0.36)을 모두 하회하며 약세이고, RSI는 29.10으로 과매도권, MACD는 -0.0295로 모멘텀이 약함. 주요 지지선은 $0.16(붕괴 시 $0.15가 강한 지지)이며 저항선은 $0.17 및 $0.18로 제시됨. 바이낸스 선물 펀딩비는 0.0008%로 중립적이나 미결제약정이 24시간 3.94% 증가해 $28,151,899를 기록했고, 1시간 테이커 매수/매도 비율은 0.8281로 매도세가 우세함. 바이낸스 전체 계정은 52.8% 롱·47.2% 숏, 상위 트레이더는 60.1% 롱·39.9% 숏(12월25일 07:00 UTC 기준)으로 롱 편향이지만 실제 체결은 매도세가 지배적임.",
       "quotes": []
      }
     }
    ],
-   "cbPrem": 0.050083199226791386,
+   "cbPrem": -0.013785635625962467,
    "etf": null,
    "daily": {
     "t": [
@@ -3711,15 +3734,10 @@
      0.1545,
      0.1671,
      0.1574,
-     0.158
+     0.1548
     ]
    },
    "tags": [
-    {
-     "t": "미국 매수 우위",
-     "c": "up",
-     "p": 6
-    },
     {
      "t": "추세 하락",
      "c": "dn",
@@ -3731,29 +3749,25 @@
      "p": 4
     }
    ],
-   "brief": "미즈호 계열사와 일본 ETF 토큰화 추진 대비 경영권 소송·델라웨어 법원 판결로 불확실성. 선물 HL·OKX 펀딩비 모두 강한 음수(-6.7%HL, -0.025%OKX)로 숏 우세. 월 30일간 -44% 낙폭. 옵션 데이터 없음."
+   "brief": "델라웨어 법원 경영권 판단 소송(16% 급락) 및 일본 미즈호 계열 ETF 토큰화 협력 혼조. 강한 음수펀딩(-36.68% APR)으로 최악 단계, 숏 우세. 월 46% 하락, 추세 명백 약세."
   },
   {
    "sym": "SUI",
    "name": "수이",
    "cg": "sui",
    "market": {
-    "price": 0.580569,
-    "mcap": 2414958416.0,
+    "price": 0.576758,
+    "mcap": 2399106617.0,
     "rank": 34,
-    "vol": 180673864.0,
+    "vol": 176707586.0,
     "high24": 0.604324,
-    "low24": 0.575442,
-    "ch24": 1.05301,
-    "ch7": -0.9442,
-    "ch30": -12.481,
+    "low24": 0.573327,
+    "ch24": -2.17638,
+    "ch7": -5.3214,
+    "ch30": -14.3231,
     "ath": 5.35,
-    "athPct": -89.14128,
+    "athPct": -89.21255,
     "spark": [
-     0.592426,
-     0.590172,
-     0.608713,
-     0.608917,
      0.613361,
      0.615863,
      0.618728,
@@ -3833,27 +3847,31 @@
      0.592524,
      0.582531,
      0.580356,
-     0.581462
+     0.581462,
+     0.585337,
+     0.587826,
+     0.588489,
+     0.578516
     ],
-    "sparkEnd": 1798233340773,
+    "sparkEnd": 1798263571981,
     "sparkStepH": 2,
-    "krw": 774.04
+    "krw": 768.83
    },
    "hl": {
-    "funding": 9.5365e-06,
-    "fundingApr": 8.353974,
-    "oiUsd": 13038034.481640002,
-    "mark": 0.58065,
-    "basis": -0.05163955589981839,
-    "vol24": 3147229.71379
+    "funding": -2.15591e-05,
+    "fundingApr": -18.885771600000005,
+    "oiUsd": 12868769.195619998,
+    "mark": 0.57655,
+    "basis": -0.0710621186910787,
+    "vol24": 3160702.7383329975
    },
    "okx": {
-    "funding": -7.70279880844e-05,
+    "funding": 3.60646690781e-05,
     "nextFunding": null,
-    "oiUsd": 17019307.1627,
-    "oiCcy": 29308261.0,
-    "lsRatio": 2.4,
-    "oiChg24": 4.11612510751036
+    "oiUsd": 16573525.239,
+    "oiCcy": 28748526.0,
+    "lsRatio": 2.53,
+    "oiChg24": 0.6845551447859366
    },
    "options": null,
    "news": [
@@ -3865,17 +3883,17 @@
      "lang": "ko"
     },
     {
-     "title": "아발란체(AVAX) 코인 전망 — 같은 고속 레이어1, 수이(SUI)와 지금 갈린 이유",
-     "src": "Mitrade",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLS1STzBLdU5yam16Tm85cklNQ3BoX3lrbTR6QUdRcVl0RzQtWGJIM3VuMmpCX19wUlNwa0E0aXRYSVljZXpRUGlZM0Y5Y1E4bG10ZFROTU9EaE1JdXd6MVR4V3FIbFFBVWRCVkdFd0F6Y0xvck15TDdLQjIwZDkzblNSeGR0ZDFfTmpwZlRwT0s?oc=5",
-     "ts": "2026-12-25 15:41",
-     "lang": "ko"
-    },
-    {
      "title": "도지코인·수이 2배 ETF 등 6종 청산…1월 8일 현금 정산",
      "src": "코인리더스",
      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBMa1Y5LXBFSHFxN20td3NUYklndFVuZmxLQzRGUFVqcU02VlpmRGdSMnhXY0w0bkZqc0kzS196RkJhLTd3QmI5cy1B?oc=5",
      "ts": "2026-12-25 08:46",
+     "lang": "ko"
+    },
+    {
+     "title": "아발란체(AVAX) 코인 전망 — 같은 고속 레이어1, 수이(SUI)와 지금 갈린 이유",
+     "src": "Mitrade",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLS1STzBLdU5yam16Tm85cklNQ3BoX3lrbTR6QUdRcVl0RzQtWGJIM3VuMmpCX19wUlNwa0E0aXRYSVljZXpRUGlZM0Y5Y1E4bG10ZFROTU9EaE1JdXd6MVR4V3FIbFFBVWRCVkdFd0F6Y0xvck15TDdLQjIwZDkzblNSeGR0ZDFfTmpwZlRwT0s?oc=5",
+     "ts": "2026-12-24 17:00",
      "lang": "ko"
     },
     {
@@ -3886,20 +3904,33 @@
      "lang": "ko"
     },
     {
-     "title": "예측: 애벌란체나 수이가 2026년 손실을 2027년에 회복할 수 있을까?",
+     "title": "헤데라 10만 개, 하이퍼리퀴드 70개, 수이 8,000개가 10만 달러 가치를 가질 수 있을까?",
      "src": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcGJ5TjdXNV9ubjRaejgxQUF0MDVORFlPZW04M2YtM2NQUDRWMTRXQVQxMk5TZlZpWUd1VjZlUFlacG5SMmM3OHpvRk1QVTZIMkk2YnBlT1pNWnJsd3dNbThBc2RPVE5UYUk2TUFYSERMSkxSc3NDOTZTanFybzAtYnBpRTZmZUo0M1JVNjJiNlNNM1dzRzBIandWenFPd3RGZXc3ZnZvOFZ6bXRIa3hTVXoxUUl1THI4RmdzUXhnWQ?oc=5",
-     "ts": "2026-12-26 02:29",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNFFlV2tVZFVfYVU0Q2pNMUtnYzFUaVl6QXlHT2pyS0dDMVNsNUlBN29wSDdvMzZHa0ZTSkdZc0ZKN0F6N1ZLVWMxRERIQS1QdmpYaFJ4bTRvcjNmdVVaQzRrME5aTmQtODdnNUI2dVA4NmJTcWFLUWRyNlFMQkpzclN6VzFEalBxd1N0Q0ZiajRfNlpHZTVPeTlYekdlT2xSalFfb3lYTFUtRG5pUldrb2diel9wQkp6eURlM3JqTDZUaGIz?oc=5",
+     "ts": "2026-12-26 06:15",
      "lang": "en",
-     "orig": "Prediction: Can Avalanche or Sui Recover Its 2026 Losses in 2027?",
-     "real": "https://247wallst.com/investing/cryptocurrency/2026/12/25/prediction-can-avalanche-or-sui-recover-its-2026-losses-in-2027/",
+     "orig": "Could 100,000 Hedera, 70 Hyperliquid or 8,000 Sui Ever Be Worth $100,000?",
+     "real": "https://247wallst.com/investing/cryptocurrency/2026/12/25/could-100000-hedera-70-hyperliquid-or-8000-sui-ever-be-worth-100000/",
      "ko": {
-      "sum": "2026년 Avalanche(AVAX)는 $5.95, Sui(SUI)는 $0.589에 거래 중이며 둘 다 연초 대비 큰 폭 하락함. 2025년 말 종가 기준 AVAX는 51.5%, SUI는 58.4% 하락해 손익분기점 회복에는 각각 106.9%, 137.7%의 상승이 필요함. AVAX는 NYSE 연계 토큰화 증권 플랫폼 공급 계획이라는 구체적 호재가 있으나 아직 수요로 이어지지 않았고, SUI는 유통량의 상당 부분이 추가로 언락될 예정이어서 신규 수요 확보가 과제임. 분석 결과 AVAX가 SUI보다 회복 가능성이 다소 높게 평가되나, 두 코인 모두 2027년 중 손익분기점 도달은 암호화폐 시장 전반의 상승 없이는 어려울 것으로 전망됨.",
+      "sum": "10만 Hedera(HBAR), 70 Hyperliquid(HYPE), 8천 Sui(SUI) 보유액이 각각 약 $5,000 수준으로 평가됨. HBAR $0.047, HYPE $69, SUI $0.59에 거래되며 2026년 HYPE는 170.9% 상승한 반면 HBAR는 55.5%, SUI는 58.2% 하락함. 각 코인이 $100,000 가치가 되려면 약 21배 상승 필요, HBAR $1.00, HYPE $1,429, SUI $12.50에 도달해야 함. 공급량 증가가 목표 시가총액을 더 키워, HYPE 스트레스 공급 10억개 가정 시 필요한 시가총액이 $1.43 trillion에 달함. 강세 시나리오를 적용해도 세 보유액 모두 $100,000에 미치지 못하며, Hyperliquid는 $100 billion 시가총액에서도 70개가 $14,000에 그침.",
       "quotes": []
      }
     },
     {
-     "title": "수이(SUI) 138.9 tx/s로 5번째로 빠른 블록체인 기록",
+     "title": "전망: 아발란체·수이, 2026년 손실 2027년에 만회할 수 있을까?",
+     "src": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTGZjS2k3WDBhNWxiSEcwOUFPdXZ5dm52cWVoNnk3Xy1GUUFWcVJobWVRN1ZkZlFYYjFlTWlIUmo1NnhVeVV2Ri0wOUx3NnA1N0tTUDFGb1hrV2xDOWdLV21PVzdtTWl4THhpZlcwYWJQb1NzUHA1azJLUllCVXpRVGNsbG1kcERsLVZfSFNlbTdNX1M3ZGlPM3RPV3E4ZXlaYURNV3l3TDQyY2toM01jWnpuSDhwV2hrNzlhQ1FvWG5GQU1jLVEzZ1had2szMXgyRVNIUmljdHFPYVR0dXp0ZFdn?oc=5",
+     "ts": "2026-12-26 02:37",
+     "lang": "en",
+     "orig": "Prediction: Can Avalanche or Sui Recover Its 2026 Losses in 2027?",
+     "real": "https://www.theglobeandmail.com/investing/markets/stocks/SCHW/pressreleases/9439092/prediction-can-avalanche-or-sui-recover-its-2026-losses-in-2027/",
+     "ko": {
+      "sum": "Avalanche(AVAX)는 $5.95, Sui(SUI)는 $0.589에 거래되며 2026년 각각 51.5%, 58.4% 하락함. 손익분기점 복귀를 위해 AVAX는 106.9%, SUI는 137.7% 상승이 필요함. 공급량 증가로 손익분기 시가총액이 AVAX $5.79 billion~$6.16 billion, SUI $7 billion~$8.4 billion으로 높아짐. 기본 시나리오에서는 두 코인 모두 손익분기에 도달하지 못하고, 강세 시나리오(AVAX $10 billion/$21.28, SUI $12 billion/$2.40)에서만 달성 가능함. Avalanche는 NYSE 연계 토큰화 플랫폼 공급 계획이 있으나 출시일 미정이며 최근 60일간 33.6% 하락함. Sui는 약 41.6억 SUI가 이미 풀렸고 1월 추가 언락이 예정된 가운데, 미국 현물 Sui ETF 출시에도 올해 약 58% 하락세가 지속됨.",
+      "quotes": []
+     }
+    },
+    {
+     "title": "수이(SUI), 초당 138.9건 거래로 5위 최고 속도 블록체인 등극",
      "src": "Cryptonews.net",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5td1RTbjJ4XzZHNUx2OEoteFZIWno3aDVMQ2hOV2xDWGE4NmZGNVV1b3lhRnZhU1BVT2kxdmI1UkNJSWRQSER6cWJsYnNtOFUyUXlvWjllaW55dw?oc=5",
      "ts": "2026-12-26 02:25",
@@ -3912,7 +3943,7 @@
      }
     },
     {
-     "title": "수이 암호화폐, 2026년 12월 29일까지 $0.440801로 하락 예상",
+     "title": "수이 코인, 2026년 12월 29일까지 0.440801달러로 하락 전망",
      "src": "Cryptonews.net",
      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMYUVhLTJKZXdwdmt1RDFkSnVFM0RBSHhoaHU3bkw3dWxvWmFGSVNTa1pCTkh2aHkzd3dsdk5BdjZZUm9uc0x6MW5aVlR0ZnllcEJPWHUwcWl5ZVk?oc=5",
      "ts": "2026-12-26 01:00",
@@ -3923,22 +3954,9 @@
       "sum": "Sui 가격 예측 모델에 따르면 $SUI가 향후 5일간 -23.33% 하락해 2026년 12월 29일까지 $0.440801에 도달할 것으로 전망됨. 현재 $SUI는 $0.579983에 거래되며 최근 24시간 3.01% 상승해 전체 암호화폐 시장(24시간 2.72% 상승)보다 소폭 앞섬. 최근 30일간은 -11.81%, 3개월간은 -44.57%, 1년간은 -58.80% 하락하는 등 중장기적으로 약세 흐름을 보임. 2025년 1월 4일 사상 최고가 $5.34를 기록한 이후 하락세가 이어지고 있으며, 현재 사이클 고점은 $0.624205, 저점은 $0.507561임. 기술적 지표 중 63%(17개)가 약세, 37%(10개)가 강세를 시사해 전반적으로 약세 심리가 우세하며, 암호화폐 공포탐욕지수는 13(극단적 공포)을 기록함. RSI14는 42.86으로 중립 구간이나, SMA50·SMA200 위에서 거래되고 있어 일부 지표는 강세 신호를 보임.",
       "quotes": []
      }
-    },
-    {
-     "title": "모르포 to 수이 - 모르포에서 수이 실시간 환율",
-     "src": "Bleap",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wM3pHQ3ZBWXEzOUkwZ0FuRkgwWGlUdGNsZU00RWpfdzEyak1pMDNNRU5wUVFsY1ltNnIxakljOW1DUll5TWlJSldUSDdIT3RNQkc0MVk5b2RlZEU1QVE?oc=5",
-     "ts": "2026-12-25 23:09",
-     "lang": "en",
-     "orig": "1 MORPHO to SUI - Morpho to Sui Live Exchange Rate",
-     "real": "https://www.bleap.finance/converter/morpho-to-sui",
-     "ko": {
-      "sum": "MORPHO와 SUI 간 실시간 환율 정보를 제공하는 페이지로, 1 MORPHO는 약 2.67 SUI, 1 SUI는 약 0.37412 MORPHO로 환산됨. Bleap 플랫폼을 통해 MORPHO-SUI를 포함한 2000개 이상 토큰 간 무료 환전이 가능하다고 안내함. Morpho는 담보예치 없이 이자 수익과 대출이 가능한 오픈 플랫폼으로 소개됨. SUI의 유통량은 약 4,159,640,599 SUI이며, 역대 최고가는 2025년 1월4일 $5.35, 최저가는 2023년 10월19일 $0.3648로 기록됨. 참고로 비트코인 $49,511.02, 이더리움 $1,573.73 등 관련 자산 가격도 함께 제시됨.",
-      "quotes": []
-     }
     }
    ],
-   "cbPrem": 0.017385770058475636,
+   "cbPrem": 0.01367524367466011,
    "etf": null,
    "daily": {
     "t": [
@@ -4123,49 +4141,45 @@
      0.5605,
      0.5912,
      0.5823,
-     0.5808
+     0.5764
     ]
    },
    "tags": [
-    {
-     "t": "숏 스퀴즈 주의",
-     "c": "warn",
-     "p": 8
-    },
     {
      "t": "추세 하락",
      "c": "dn",
      "p": 5
     },
     {
-     "t": "롱 쏠림 2.4",
+     "t": "숏 우세 펀딩",
+     "c": "dn",
+     "p": 4
+    },
+    {
+     "t": "롱 쏠림 2.5",
      "c": "warn",
      "p": 4
     }
    ],
-   "brief": "수이 2배 레버리지 ETF 미국 청산(1월 4일 거래 마감). 선물 펀딩비 양수(0.95%HL)·음수(OKX)로 양극. LS비 2.4 롱 쏠림. 월간 -12% 낙폭 중 단기 반등. 옵션 데이터 없음."
+   "brief": "21Shares 2배 ETF 청산(1월 8일 정산) 임박, 강제 청산 압박. 음수펀딩(-18.89% APR) 숏 우세이나 롱 쏠림(2.53배) 과다, 포지션 위험 고조. 옵션 데이터 없음."
   },
   {
    "sym": "VIRTUAL",
    "name": "버추얼프로토콜",
    "cg": "virtual-protocol",
    "market": {
-    "price": 0.323518,
-    "mcap": 212999757.0,
-    "rank": 140,
-    "vol": 33806477.0,
-    "high24": 0.332504,
+    "price": 0.323249,
+    "mcap": 212822281.0,
+    "rank": 139,
+    "vol": 35279297.0,
+    "high24": 0.339048,
     "low24": 0.319073,
-    "ch24": -0.85833,
-    "ch7": 9.9248,
-    "ch30": -8.6808,
+    "ch24": -2.12688,
+    "ch7": 2.1641,
+    "ch30": -9.5988,
     "ath": 5.07,
-    "athPct": -93.61268,
+    "athPct": -93.618,
     "spark": [
-     0.312011,
-     0.3154,
-     0.307605,
-     0.31763,
      0.326336,
      0.317271,
      0.315071,
@@ -4245,27 +4259,31 @@
      0.325267,
      0.321429,
      0.320528,
-     0.322266
+     0.322266,
+     0.324382,
+     0.326503,
+     0.330427,
+     0.326411
     ],
-    "sparkEnd": 1798233340773,
+    "sparkEnd": 1798263571981,
     "sparkStepH": 2,
-    "krw": 431.21
+    "krw": 430.95
    },
    "hl": {
-    "funding": 1.25e-05,
-    "fundingApr": 10.950000000000001,
-    "oiUsd": 1785412.872726,
-    "mark": 0.32313,
-    "basis": -0.0989333745555876,
-    "vol24": 339323.210846
+    "funding": -9.001e-06,
+    "fundingApr": -7.884876,
+    "oiUsd": 1817741.169792,
+    "mark": 0.32304,
+    "basis": -0.11131725417440341,
+    "vol24": 347810.1296539999
    },
    "okx": {
     "funding": 5e-05,
     "nextFunding": null,
-    "oiUsd": 1517863.8752,
-    "oiCcy": 4696361.0,
-    "lsRatio": 1.19,
-    "oiChg24": 8.852785974576904
+    "oiUsd": 1543359.2013,
+    "oiCcy": 4776723.0,
+    "lsRatio": 1.2,
+    "oiChg24": 7.597827551091774
    },
    "options": null,
    "news": [
@@ -4277,7 +4295,7 @@
      "lang": "ko"
     }
    ],
-   "cbPrem": -0.08547528430813411,
+   "cbPrem": 0.1449632384737054,
    "etf": null,
    "daily": {
     "t": [
@@ -4462,22 +4480,22 @@
      0.2995,
      0.3318,
      0.3212,
-     0.3237
+     0.3231
     ]
    },
    "tags": [
     {
-     "t": "신규 숏 유입",
-     "c": "dn",
+     "t": "미국 매수 우위",
+     "c": "up",
      "p": 6
     },
     {
-     "t": "미국 매도 우위",
+     "t": "숏 우세 펀딩",
      "c": "dn",
-     "p": 6
+     "p": 4
     }
    ],
-   "brief": "블록체인 로봇 경제 테마 신규 주목. 선물 펀딩비 양수(1.25%HL, 0.005%OKX) 약한 롱. OKX 신규 숏 유입(8.85% OI 증가). 미국 매도 우위. 거래량 소규모로 변동성 큼."
+   "brief": "블록체인 로봇 경제 테마 단일 뉴스만, 소형 코인 유동성 제약. 음수펀딩(-7.88% APR) 숏 우위, OKX 고펀딩(+5e-05) 대비 롱 비중 낮음(1.2배). 옵션 데이터 없음."
   }
  ],
  "errors": []
